@@ -1,0 +1,31 @@
+<article class="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-surface p-3 shadow-card transition duration-300 motion-safe:hover:-translate-y-1 hover:shadow-soft">
+  {% if edition.is_available and edition.discount_percent %}
+    <span class="discount-ribbon" aria-label="تخفیف ویژه {{ edition.discount_percent|persian_digits }} درصد">
+      <i data-lucide="sparkles" class="size-4" aria-hidden="true"></i>
+      تخفیف ویژه
+    </span>
+  {% endif %}
+  <a href="{{ edition.work.get_absolute_url }}" class="block w-full">
+    {% include 'partials/book_card_cover.html' %}
+  </a>
+  <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+    <a href="{{ edition.work.get_absolute_url }}" class="line-clamp-2 font-bold leading-7 text-primary">{{ edition.work.title_fa|persian_digits }}</a>
+    <p class="mt-1 text-sm text-muted">{{ edition.work.author.name|persian_digits }}</p>
+    <div class="mt-auto flex flex-wrap items-end justify-between gap-2 pt-4">
+      <div>
+        {% if edition.is_available and edition.sale_price %}<del class="block text-xs text-muted">{{ edition.price|floatformat:0|persian_digits }} تومان</del>{% endif %}
+        <span class="font-bold tabular-nums">{{ edition.current_price|floatformat:0|persian_digits }} تومان</span>
+      </div>
+      <span class="text-xs text-muted">{{ edition.publisher.name|persian_digits }}</span>
+    </div>
+    <form action="{% url 'cart:add' edition.id %}" method="post" class="mt-4">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.path }}">
+      <button class="btn-primary w-full px-1 text-xs sm:px-2 sm:text-sm" {% if not edition.is_available %}disabled{% endif %}>
+        <i data-lucide="shopping-cart" class="hidden size-5 shrink-0 sm:block" aria-hidden="true"></i>
+        {% if edition.is_available %}افزودن به سبد{% else %}ناموجود{% endif %}
+      </button>
+    </form>
+  </div>
+</article>
+

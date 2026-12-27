@@ -1,0 +1,5863 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+      "name": "ادبیات داستانی",
+      "slug": "fiction",
+      "description": "کتاب‌های منتخب حوزه ادبیات داستانی",
+      "icon": "book-open",
+      "order": 1
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": {
+      "name": "روان‌شناسی",
+      "slug": "psychology",
+      "description": "کتاب‌های منتخب حوزه روان‌شناسی و توسعه فردی",
+      "icon": "brain",
+      "order": 2
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 3,
+    "fields": {
+      "name": "تاریخ و علم",
+      "slug": "history-science",
+      "description": "کتاب‌های منتخب حوزه تاریخ و علم",
+      "icon": "atom",
+      "order": 3
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 4,
+    "fields": {
+      "name": "فلسفه",
+      "slug": "philosophy",
+      "description": "کتاب‌های منتخب حوزه فلسفه",
+      "icon": "landmark",
+      "order": 4
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 5,
+    "fields": {
+      "name": "فناوری و کسب‌وکار",
+      "slug": "technology",
+      "description": "کتاب‌های منتخب حوزه فناوری و کسب‌وکار",
+      "icon": "laptop",
+      "order": 5
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 6,
+    "fields": {
+      "name": "کودک و نوجوان",
+      "slug": "children",
+      "description": "کتاب‌های منتخب حوزه کودک و نوجوان",
+      "icon": "blocks",
+      "order": 6
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 7,
+    "fields": {
+      "name": "شعر فارسی",
+      "slug": "poetry",
+      "description": "کتاب‌های منتخب حوزه شعر فارسی",
+      "icon": "feather",
+      "order": 7
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 8,
+    "fields": {
+      "name": "اقتصاد و سرمایه‌گذاری",
+      "slug": "economics",
+      "description": "کتاب‌های منتخب حوزه اقتصاد و سرمایه‌گذاری",
+      "icon": "chart-no-axes-combined",
+      "order": 8
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 1,
+    "fields": {
+      "name": "لئو تولستوی",
+      "slug": "author-1",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 2,
+    "fields": {
+      "name": "فئودور داستایفسکی",
+      "slug": "author-2",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 3,
+    "fields": {
+      "name": "گابریل گارسیا مارکز",
+      "slug": "author-3",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 4,
+    "fields": {
+      "name": "صادق هدایت",
+      "slug": "author-4",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 5,
+    "fields": {
+      "name": "آنتوان دو سنت اگزوپری",
+      "slug": "author-5",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 6,
+    "fields": {
+      "name": "فرانتس کافکا",
+      "slug": "author-6",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 7,
+    "fields": {
+      "name": "ارنست همینگوی",
+      "slug": "author-7",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 8,
+    "fields": {
+      "name": "اف. اسکات فیتزجرالد",
+      "slug": "author-8",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 9,
+    "fields": {
+      "name": "جورج اورول",
+      "slug": "author-9",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 10,
+    "fields": {
+      "name": "جروم دیوید سالینجر",
+      "slug": "author-10",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 11,
+    "fields": {
+      "name": "جین آستن",
+      "slug": "author-11",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 12,
+    "fields": {
+      "name": "امیلی برونته",
+      "slug": "author-12",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 13,
+    "fields": {
+      "name": "هارپر لی",
+      "slug": "author-13",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 14,
+    "fields": {
+      "name": "پائولو کوئیلو",
+      "slug": "author-14",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 15,
+    "fields": {
+      "name": "مت هیگ",
+      "slug": "author-15",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 16,
+    "fields": {
+      "name": "مارکوس زوساک",
+      "slug": "author-16",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 17,
+    "fields": {
+      "name": "ویکتور فرانکل",
+      "slug": "author-17",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 18,
+    "fields": {
+      "name": "دنیل کانمن",
+      "slug": "author-18",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 19,
+    "fields": {
+      "name": "جیمز کلیر",
+      "slug": "author-19",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 20,
+    "fields": {
+      "name": "چارلز داهیگ",
+      "slug": "author-20",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 21,
+    "fields": {
+      "name": "کال نیوپورت",
+      "slug": "author-21",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 22,
+    "fields": {
+      "name": "مارک منسن",
+      "slug": "author-22",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 23,
+    "fields": {
+      "name": "میهالی چیکسنت‌میهالی",
+      "slug": "author-23",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 24,
+    "fields": {
+      "name": "دانیل گلمن",
+      "slug": "author-24",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 25,
+    "fields": {
+      "name": "یووال نوح هراری",
+      "slug": "author-25",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 26,
+    "fields": {
+      "name": "استیون هاوکینگ",
+      "slug": "author-26",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 27,
+    "fields": {
+      "name": "جرد دایموند",
+      "slug": "author-27",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 28,
+    "fields": {
+      "name": "پیتر فرانکوپن",
+      "slug": "author-28",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 29,
+    "fields": {
+      "name": "یرواند آبراهامیان",
+      "slug": "author-29",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 30,
+    "fields": {
+      "name": "ویل دورانت",
+      "slug": "author-30",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 31,
+    "fields": {
+      "name": "یوستین گردر",
+      "slug": "author-31",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 32,
+    "fields": {
+      "name": "افلاطون",
+      "slug": "author-32",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 33,
+    "fields": {
+      "name": "مارکوس اورلیوس",
+      "slug": "author-33",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 34,
+    "fields": {
+      "name": "آلبر کامو",
+      "slug": "author-34",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 35,
+    "fields": {
+      "name": "ژان پل سارتر",
+      "slug": "author-35",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 36,
+    "fields": {
+      "name": "رابرت سی. مارتین",
+      "slug": "author-36",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 37,
+    "fields": {
+      "name": "اندرو هانت",
+      "slug": "author-37",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 38,
+    "fields": {
+      "name": "اریش گاما",
+      "slug": "author-38",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 39,
+    "fields": {
+      "name": "آلن دوباتن",
+      "slug": "alain-de-botton",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 40,
+    "fields": {
+      "name": "استیو کروگ",
+      "slug": "author-40",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 41,
+    "fields": {
+      "name": "اریک ریس",
+      "slug": "author-41",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 42,
+    "fields": {
+      "name": "مارگارت وایز براون",
+      "slug": "author-42",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 43,
+    "fields": {
+      "name": "موریس سنداک",
+      "slug": "author-43",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 44,
+    "fields": {
+      "name": "رولد دال",
+      "slug": "author-44",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 45,
+    "fields": {
+      "name": "نیل گیمن",
+      "slug": "author-45",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 46,
+    "fields": {
+      "name": "آر. جی. پالاسیو",
+      "slug": "author-46",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 47,
+    "fields": {
+      "name": "حافظ شیرازی",
+      "slug": "author-47",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 48,
+    "fields": {
+      "name": "مولانا جلال‌الدین بلخی",
+      "slug": "author-48",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 49,
+    "fields": {
+      "name": "عمر خیام",
+      "slug": "author-49",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 50,
+    "fields": {
+      "name": "سهراب سپهری",
+      "slug": "author-50",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 51,
+    "fields": {
+      "name": "فروغ فرخزاد",
+      "slug": "author-51",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 52,
+    "fields": {
+      "name": "صمد بهرنگی",
+      "slug": "author-52",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 53,
+    "fields": {
+      "name": "پیتر تیل",
+      "slug": "author-53",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 54,
+    "fields": {
+      "name": "مورگان هاوزل",
+      "slug": "author-54",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 55,
+    "fields": {
+      "name": "رابرت کیوساکی",
+      "slug": "author-55",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 56,
+    "fields": {
+      "name": "بنجامین گراهام",
+      "slug": "author-56",
+      "bio": "نویسنده کتاب‌های ماندگار و خواندنی؛ این معرفی کوتاه برای داده نمایشی الی‌بوک نوشته شده است."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 1,
+    "fields": {
+      "name": "نشر چشمه",
+      "slug": "publisher-1",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%DA%86%D8%B4",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 2,
+    "fields": {
+      "name": "نشر نی",
+      "slug": "publisher-2",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D9%86%DB%8C",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 3,
+    "fields": {
+      "name": "نشر ماهی",
+      "slug": "publisher-3",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D9%85%D8%A7",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 4,
+    "fields": {
+      "name": "انتشارات نگاه",
+      "slug": "publisher-4",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D8%A7%D8%B1",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 5,
+    "fields": {
+      "name": "نشر معین",
+      "slug": "publisher-5",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D9%85%D8%B1",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 6,
+    "fields": {
+      "name": "انتشارات ققنوس",
+      "slug": "publisher-6",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D8%A7%D8%B1",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 7,
+    "fields": {
+      "name": "نشر ثالث",
+      "slug": "publisher-7",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D8%AB%D8%A7",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 8,
+    "fields": {
+      "name": "نشر آموت",
+      "slug": "publisher-8",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D8%A2%D9%85",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 9,
+    "fields": {
+      "name": "نشر میلکان",
+      "slug": "publisher-9",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D9%85%DB%8C",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.publisher",
+    "pk": 10,
+    "fields": {
+      "name": "نشر نوین",
+      "slug": "publisher-10",
+      "logo_url": "https://placehold.co/160x160/D8DDC9/263F3A?text=%D9%86%D9%88",
+      "description": "یکی از ناشران فعال و شناخته‌شده بازار کتاب ایران."
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 1,
+    "fields": {
+      "name": "سروش حبیبی",
+      "slug": "translator-1"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 2,
+    "fields": {
+      "name": "مهدی غبرایی",
+      "slug": "translator-2"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 3,
+    "fields": {
+      "name": "نجف دریابندری",
+      "slug": "translator-3"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 4,
+    "fields": {
+      "name": "کاوه میرعباسی",
+      "slug": "translator-4"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 5,
+    "fields": {
+      "name": "صالح حسینی",
+      "slug": "translator-5"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 6,
+    "fields": {
+      "name": "لیلی گلستان",
+      "slug": "translator-6"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 7,
+    "fields": {
+      "name": "پیمان خاکسار",
+      "slug": "translator-7"
+    }
+  },
+  {
+    "model": "catalog.translator",
+    "pk": 8,
+    "fields": {
+      "name": "رضا رضایی",
+      "slug": "translator-8"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 1,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "مرگ ایوان ایلیچ",
+      "title_en": "The Death of Ivan Ilyich",
+      "slug": "death-of-ivan-ilyich",
+      "author": 1,
+      "category": 1,
+      "description": "«مرگ ایوان ایلیچ» اثری از لئو تولستوی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": true,
+      "summary": "ایوان ایلیچ، قاضی موفقی که همیشه طبق انتظار دیگران زندگی کرده، در روزهای بیماری برای نخستین بار از خود می‌پرسد آیا آن‌طور که می‌خواسته زیسته است."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 1,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1001",
+      "work": 1,
+      "isbn": "9780140449617",
+      "size": "رقعی",
+      "pages": 128,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "hardcover",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ba3d7b4e365640dcae140066227aa6c9.jpg",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 12,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1036-the-death-of-ivan-ilyich"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 2,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "جنایت و مکافات",
+      "title_en": "Crime and Punishment",
+      "slug": "crime-and-punishment",
+      "author": 2,
+      "category": 1,
+      "description": "«جنایت و مکافات» اثری از فئودور داستایفسکی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": true,
+      "summary": "دانشجویی تنگدست در سن‌پترزبورگ برای محک زدن عقیده‌اش دست به قتل می‌زند. پس از آن، ترس و عذاب وجدان او را به چالش می‌کشند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 2,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1002",
+      "work": 2,
+      "isbn": "9780143058144",
+      "size": "وزیری",
+      "pages": 160,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ceed2f1d4b8f4426855b7780d4b064ba.jpg",
+      "price": 205000,
+      "sale_price": null,
+      "stock": 5,
+      "sold_count": 19,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/849-crime-and-punishment"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 3,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "برادران کارامازوف",
+      "title_en": "The Brothers Karamazov",
+      "slug": "brothers-karamazov",
+      "author": 2,
+      "category": 1,
+      "description": "«برادران کارامازوف» اثری از فئودور داستایفسکی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": true,
+      "summary": "اختلاف پدری خودکامه با پسرانش به پرونده‌ای جنایی می‌انجامد. هر برادر با پرسشی متفاوت درباره ایمان، گناه و مسئولیت روبه‌روست."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 3,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1003",
+      "work": 3,
+      "isbn": "9780374528379",
+      "size": "جیبی",
+      "pages": 192,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/35d4cade456341f1865beb0b9cac3c24.jpg",
+      "price": 230000,
+      "sale_price": null,
+      "stock": 6,
+      "sold_count": 26,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/874-the-brothers-karamazov"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 4,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "صد سال تنهایی",
+      "title_en": "One Hundred Years of Solitude",
+      "slug": "hundred-years-solitude",
+      "author": 3,
+      "category": 1,
+      "description": "«صد سال تنهایی» اثری از گابریل گارسیا مارکز است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": true,
+      "summary": "در روستای ماکوندو چند نسل از خاندان بوئندیا نام‌ها، عشق‌ها و اشتباه‌های یکدیگر را تکرار می‌کنند و اتفاق‌های شگفت بخشی از زندگی روزمره می‌شوند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 4,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1004",
+      "work": 4,
+      "isbn": "9780060883287",
+      "size": "رقعی",
+      "pages": 224,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/0d2f9a2fcb184f6398b234e0f7c63e0c.jpg",
+      "price": 255000,
+      "sale_price": 225000,
+      "stock": 7,
+      "sold_count": 33,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/155-one-hundred-years-of-solitude"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 5,
+    "fields": {
+      "created_at": "2026-10-05T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "بوف کور",
+      "title_en": "The Blind Owl",
+      "slug": "blind-owl",
+      "author": 4,
+      "category": 1,
+      "description": "«بوف کور» اثری از صادق هدایت است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": true,
+      "summary": "راوی منزوی داستان برای سایه‌اش می‌نویسد. با تکرار تصویرهای یک زن، پیرمرد و درخت سرو، مرز میان خاطره و کابوس کم‌رنگ می‌شود."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 5,
+    "fields": {
+      "created_at": "2026-10-05T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1005",
+      "work": 5,
+      "isbn": "9780802138870",
+      "size": "وزیری",
+      "pages": 256,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/a4764292f0734ec6bfd5e4e924098256.jpg",
+      "price": 280000,
+      "sale_price": null,
+      "stock": 8,
+      "sold_count": 40,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1335-the-blind-owl"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 6,
+    "fields": {
+      "created_at": "2026-10-06T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "شازده کوچولو",
+      "title_en": "The Little Prince",
+      "slug": "little-prince",
+      "author": 5,
+      "category": 1,
+      "description": "«شازده کوچولو» اثری از آنتوان دو سنت اگزوپری است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": true,
+      "summary": "خلبانی در دل صحرا با مسافری کوچک از سیاره‌ای دور آشنا می‌شود. قصه سفرهای او، گلش و روباهی که دیده، معنای دوستی را پیش چشم خلبان می‌آورد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 6,
+    "fields": {
+      "created_at": "2026-10-06T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1006",
+      "work": 6,
+      "isbn": "9780156012195",
+      "size": "جیبی",
+      "pages": 288,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "hardcover",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/3c00ae21f3164ca3879fcf36a34b9163.jpg",
+      "price": 305000,
+      "sale_price": null,
+      "stock": 9,
+      "sold_count": 47,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/433-the-little-prince"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 7,
+    "fields": {
+      "created_at": "2026-10-07T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "مسخ",
+      "title_en": "The Metamorphosis",
+      "slug": "metamorphosis",
+      "author": 6,
+      "category": 1,
+      "description": "«مسخ» اثری از فرانتس کافکا است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": true,
+      "summary": "گرگور زامزا یک صبح با بدنی حشره‌مانند از خواب بیدار می‌شود. خانواده‌ای که تا دیروز به درآمد او وابسته بود، حالا باید با حضور تازه‌اش کنار بیاید."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 7,
+    "fields": {
+      "created_at": "2026-10-07T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1007",
+      "work": 7,
+      "isbn": "9780553213690",
+      "size": "رقعی",
+      "pages": 320,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/a8f68fd95a5f46b390c7a17735caa2c8.jpg",
+      "price": 330000,
+      "sale_price": 300000,
+      "stock": 10,
+      "sold_count": 54,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1368-the-metamorphosis"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 8,
+    "fields": {
+      "created_at": "2026-10-08T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "پیرمرد و دریا",
+      "title_en": "The Old Man and the Sea",
+      "slug": "old-man-sea",
+      "author": 7,
+      "category": 1,
+      "description": "«پیرمرد و دریا» اثری از ارنست همینگوی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": true,
+      "summary": "پس از روزهای طولانی بی‌صیدی، ماهیگیری پیر به‌تنهایی از ساحل دور می‌شود و ماهی بزرگی او را به نبردی فرساینده در دریا می‌کشاند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 8,
+    "fields": {
+      "created_at": "2026-10-08T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1008",
+      "work": 8,
+      "isbn": "9780684801223",
+      "size": "وزیری",
+      "pages": 352,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/2df411f88fbe4ab4b5ded1fbbf036aa5.jpg",
+      "price": 355000,
+      "sale_price": null,
+      "stock": 11,
+      "sold_count": 61,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/56-the-old-man-and-the-sea"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 9,
+    "fields": {
+      "created_at": "2026-10-09T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "گتسبی بزرگ",
+      "title_en": "The Great Gatsby",
+      "slug": "great-gatsby",
+      "author": 8,
+      "category": 1,
+      "description": "«گتسبی بزرگ» اثری از اف. اسکات فیتزجرالد است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "نیک کاراوی مجذوب همسایه ثروتمند و مهمانی‌های باشکوهش می‌شود. پشت آن همه هیاهو، گتسبی در انتظار بازگشت یک عشق قدیمی است."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 9,
+    "fields": {
+      "created_at": "2026-10-09T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1009",
+      "work": 9,
+      "isbn": "9780743273565",
+      "size": "جیبی",
+      "pages": 384,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/36f68103ebe24efa92f8b93e4b0ceb99.jpg",
+      "price": 380000,
+      "sale_price": null,
+      "stock": 12,
+      "sold_count": 68,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/430-the-great-gatsby"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 10,
+    "fields": {
+      "created_at": "2026-10-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "قلعه حیوانات",
+      "title_en": "Animal Farm",
+      "slug": "animal-farm",
+      "author": 9,
+      "category": 1,
+      "description": "«قلعه حیوانات» اثری از جورج اورول است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "حیوانات یک مزرعه صاحبشان را بیرون می‌کنند تا جامعه‌ای برابر بسازند. به‌تدریج قوانین نوشته‌شده بر دیوار انبار تغییر می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 10,
+    "fields": {
+      "created_at": "2026-10-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1010",
+      "work": 10,
+      "isbn": "9780451526342",
+      "size": "رقعی",
+      "pages": 416,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/609910f28c18415eab153528243d4834.jpg",
+      "price": 405000,
+      "sale_price": 375000,
+      "stock": 13,
+      "sold_count": 75,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/175-animal-farm"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 11,
+    "fields": {
+      "created_at": "2026-10-11T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "۱۹۸۴",
+      "title_en": "Nineteen Eighty-Four",
+      "slug": "1984",
+      "author": 9,
+      "category": 1,
+      "description": "«۱۹۸۴» اثری از جورج اورول است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "کار وینستون بازنویسی گذشته به دلخواه حزب است. وقتی تصمیم می‌گیرد خاطرات خودش را ثبت کند، حتی یک دفترچه کوچک برایش خطرناک می‌شود."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 11,
+    "fields": {
+      "created_at": "2026-10-11T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1011",
+      "work": 11,
+      "isbn": "9780451524935",
+      "size": "وزیری",
+      "pages": 128,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "hardcover",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/9bd04981d5334bf6a10db9d76dabbc3f.jpg",
+      "price": 430000,
+      "sale_price": null,
+      "stock": 14,
+      "sold_count": 82,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/70188-1984"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 12,
+    "fields": {
+      "created_at": "2026-10-12T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "ناتور دشت",
+      "title_en": "The Catcher in the Rye",
+      "slug": "catcher-rye",
+      "author": 10,
+      "category": 1,
+      "description": "«ناتور دشت» اثری از جروم دیوید سالینجر است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "هولدن کالفیلد بعد از اخراج از مدرسه چند روز در نیویورک پرسه می‌زند و با زبانی تند و صمیمی از دلتنگی‌ها و ترس‌هایش می‌گوید."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 12,
+    "fields": {
+      "created_at": "2026-10-12T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1012",
+      "work": 12,
+      "isbn": "9780316769488",
+      "size": "جیبی",
+      "pages": 160,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/7ada4fc3b17043269517178e470483dd.jpg",
+      "price": 455000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 89,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/447-the-catcher-in-the-rye"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 13,
+    "fields": {
+      "created_at": "2026-10-13T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "غرور و تعصب",
+      "title_en": "Pride and Prejudice",
+      "slug": "pride-prejudice",
+      "author": 11,
+      "category": 1,
+      "description": "«غرور و تعصب» اثری از جین آستن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "الیزابت بنت از همان دیدار اول آقای دارسی را مغرور می‌داند. با پیچیده‌تر شدن روابط دو خانواده، او ناچار می‌شود در قضاوتش تجدیدنظر کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 13,
+    "fields": {
+      "created_at": "2026-10-13T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1013",
+      "work": 13,
+      "isbn": "9780141439518",
+      "size": "رقعی",
+      "pages": 192,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/2dd2c6f1ad1e49e69bfa924c4a5f2984.jpg",
+      "price": 180000,
+      "sale_price": 150000,
+      "stock": 16,
+      "sold_count": 96,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/823-pride-and-prejudice"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 14,
+    "fields": {
+      "created_at": "2026-10-14T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "بلندی‌های بادگیر",
+      "title_en": "Wuthering Heights",
+      "slug": "wuthering-heights",
+      "author": 12,
+      "category": 1,
+      "description": "«بلندی‌های بادگیر» اثری از امیلی برونته است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "ورود هیتکلیف به خانه خانواده ارنشاو آغاز دلبستگی و کینه‌ای است که سرنوشت دو نسل را در دشت‌های یورکشایر به هم گره می‌زند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 14,
+    "fields": {
+      "created_at": "2026-10-14T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1014",
+      "work": 14,
+      "isbn": "9780141439556",
+      "size": "وزیری",
+      "pages": 224,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/a60adaf574fc43389421b4c638c5661a.jpg",
+      "price": 205000,
+      "sale_price": null,
+      "stock": 17,
+      "sold_count": 103,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/470-wuthering-heights"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 15,
+    "fields": {
+      "created_at": "2026-10-15T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کشتن مرغ مقلد",
+      "title_en": "To Kill a Mockingbird",
+      "slug": "to-kill-mockingbird",
+      "author": 13,
+      "category": 1,
+      "description": "«کشتن مرغ مقلد» اثری از هارپر لی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "اسکات در شهری کوچک در جنوب آمریکا شاهد دفاع پدرش از مردی سیاه‌پوست است. محاکمه، معنای عدالت را در نگاه کودکانه او دگرگون می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 15,
+    "fields": {
+      "created_at": "2026-10-15T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1015",
+      "work": 15,
+      "isbn": "9780061120084",
+      "size": "جیبی",
+      "pages": 256,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/cf0e46b9c9594026b9f486ecd989555c.jpg",
+      "price": 230000,
+      "sale_price": null,
+      "stock": 18,
+      "sold_count": 110,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/41-to-kill-a-mockingbird"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 16,
+    "fields": {
+      "created_at": "2026-10-16T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کیمیاگر",
+      "title_en": "The Alchemist",
+      "slug": "alchemist",
+      "author": 14,
+      "category": 1,
+      "description": "«کیمیاگر» اثری از پائولو کوئیلو است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "سانتیاگو، چوپانی جوان، در پی رویایی تکرارشونده راهی مصر می‌شود. جست‌وجوی گنج او را با آدم‌هایی روبه‌رو می‌کند که مسیر سفرش را تغییر می‌دهند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 16,
+    "fields": {
+      "created_at": "2026-10-16T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1016",
+      "work": 16,
+      "isbn": "9780061122415",
+      "size": "رقعی",
+      "pages": 288,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "hardcover",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/44fca04c9bda4be4a19dbd810c382f55.jpg",
+      "price": 255000,
+      "sale_price": 225000,
+      "stock": 19,
+      "sold_count": 117,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/642-the-alchemist"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 17,
+    "fields": {
+      "created_at": "2026-10-17T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کتابخانه نیمه‌شب",
+      "title_en": "The Midnight Library",
+      "slug": "midnight-library",
+      "author": 15,
+      "category": 1,
+      "description": "«کتابخانه نیمه‌شب» اثری از مت هیگ است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "نورا در کتابخانه‌ای میان مرگ و زندگی به کتاب‌هایی دست پیدا می‌کند که هر کدام زندگی حاصل از یکی از انتخاب‌های نکرده او را نشان می‌دهند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 17,
+    "fields": {
+      "created_at": "2026-10-17T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1017",
+      "work": 17,
+      "isbn": "9780525559474",
+      "size": "وزیری",
+      "pages": 320,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/0acd6d55dc3c4175996baaba9aeaabdd.jpg",
+      "price": 280000,
+      "sale_price": null,
+      "stock": 20,
+      "sold_count": 124,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/45724-the-midnight-library"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 18,
+    "fields": {
+      "created_at": "2026-10-18T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "دزد کتاب",
+      "title_en": "The Book Thief",
+      "slug": "book-thief",
+      "author": 16,
+      "category": 1,
+      "description": "«دزد کتاب» اثری از مارکوس زوساک است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "در آلمان دوران جنگ، لیزل با کتاب‌هایی که به دست می‌آورد خواندن را یاد می‌گیرد. راوی غیرمنتظره داستان، مرگ، سرگذشت او را تعریف می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 18,
+    "fields": {
+      "created_at": "2026-10-18T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1018",
+      "work": 18,
+      "isbn": "9780375842207",
+      "size": "جیبی",
+      "pages": 352,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/471bab505d8946a0b42b1dabaf5db3ba.jpg",
+      "price": 305000,
+      "sale_price": null,
+      "stock": 21,
+      "sold_count": 131,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/94-the-book-thief"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 19,
+    "fields": {
+      "created_at": "2026-10-19T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "انسان در جست‌وجوی معنا",
+      "title_en": "Man's Search for Meaning",
+      "slug": "man-search-meaning",
+      "author": 17,
+      "category": 2,
+      "description": "«انسان در جست‌وجوی معنا» اثری از ویکتور فرانکل است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "فرانکل خاطرات اردوگاه‌های کار اجباری را با تأملی درباره توان انسان برای یافتن معنا در شرایط دشوار پیوند می‌زند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 19,
+    "fields": {
+      "created_at": "2026-10-19T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1019",
+      "work": 19,
+      "isbn": "9780807014295",
+      "size": "رقعی",
+      "pages": 384,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ced61f110d5644b199059c6ac36a244e.jpg",
+      "price": 330000,
+      "sale_price": 300000,
+      "stock": 4,
+      "sold_count": 18,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1007-man-s-search-for-meaning"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 20,
+    "fields": {
+      "created_at": "2026-10-20T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تفکر سریع و کند",
+      "title_en": "Thinking, Fast and Slow",
+      "slug": "thinking-fast-slow",
+      "author": 18,
+      "category": 2,
+      "description": "«تفکر سریع و کند» اثری از دنیل کانمن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "کانمن با آزمایش‌های ساده نشان می‌دهد ذهن چه وقت به برداشت فوری تکیه می‌کند و کجا برای قضاوت دقیق‌تر به مکث نیاز دارد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 20,
+    "fields": {
+      "created_at": "2026-10-20T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1020",
+      "work": 20,
+      "isbn": "9780374533557",
+      "size": "وزیری",
+      "pages": 416,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/74ced1b0e5244bd8919d97cad7c86586.jpg",
+      "price": 355000,
+      "sale_price": null,
+      "stock": 5,
+      "sold_count": 25,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1597-thinking-fast-and-slow"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 21,
+    "fields": {
+      "created_at": "2026-10-21T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "عادت‌های اتمی",
+      "title_en": "Atomic Habits",
+      "slug": "atomic-habits",
+      "author": 19,
+      "category": 2,
+      "description": "«عادت‌های اتمی» اثری از جیمز کلیر است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "جیمز کلیر از تغییرهای کوچک در محیط و برنامه روزانه شروع می‌کند و راه‌هایی برای آسان‌تر کردن تکرار یک رفتار پیشنهاد می‌دهد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 21,
+    "fields": {
+      "created_at": "2026-10-21T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1021",
+      "work": 21,
+      "isbn": "9780735211292",
+      "size": "جیبی",
+      "pages": 128,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "hardcover",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/d5741b2955f94484981af55976301b07.jpg",
+      "price": 380000,
+      "sale_price": null,
+      "stock": 6,
+      "sold_count": 32,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/12672-atomic-habits"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 22,
+    "fields": {
+      "created_at": "2026-10-22T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "قدرت عادت",
+      "title_en": "The Power of Habit",
+      "slug": "power-of-habit",
+      "author": 20,
+      "category": 2,
+      "description": "«قدرت عادت» اثری از چارلز داهیگ است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "داهیگ با روایت‌هایی از خانه، ورزش و محیط کار توضیح می‌دهد چطور نشانه‌ها و پاداش‌ها یک رفتار را به عادت تبدیل می‌کنند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 22,
+    "fields": {
+      "created_at": "2026-10-22T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1022",
+      "work": 22,
+      "isbn": "9780812981605",
+      "size": "رقعی",
+      "pages": 160,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/237dddd790c8411492aa0978b17c985c.jpg",
+      "price": 405000,
+      "sale_price": 375000,
+      "stock": 7,
+      "sold_count": 39,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/844-the-power-of-habit"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 23,
+    "fields": {
+      "created_at": "2026-10-23T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کار عمیق",
+      "title_en": "Deep Work",
+      "slug": "deep-work",
+      "author": 21,
+      "category": 2,
+      "description": "«کار عمیق» اثری از کال نیوپورت است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "نیوپورت با مثال‌هایی از زندگی نویسندگان و پژوهشگران نشان می‌دهد چطور می‌توان در میان وقفه‌های روزانه برای تمرکز طولانی جا باز کرد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 23,
+    "fields": {
+      "created_at": "2026-10-23T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1023",
+      "work": 23,
+      "isbn": "9781455586691",
+      "size": "وزیری",
+      "pages": 192,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/58f344d7991b42af8aea69da2276c7f6.jpg",
+      "price": 430000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 46,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/14063-deep-work"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 24,
+    "fields": {
+      "created_at": "2026-10-24T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "هنر ظریف بی‌خیالی",
+      "title_en": "The Subtle Art of Not Giving a F*ck",
+      "slug": "subtle-art",
+      "author": 22,
+      "category": 2,
+      "description": "«هنر ظریف بی‌خیالی» اثری از مارک منسن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "منسن با لحنی صریح از انتخاب دغدغه‌ها می‌گوید. کدام مشکلات ارزش وقت و انرژی ما را دارند و کدام را می‌توان رها کرد؟"
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 24,
+    "fields": {
+      "created_at": "2026-10-24T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1024",
+      "work": 24,
+      "isbn": "9780062457714",
+      "size": "جیبی",
+      "pages": 224,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/93021de5e7fb4ac5ab17f0ff0e2208f1.jpg",
+      "price": 455000,
+      "sale_price": null,
+      "stock": 9,
+      "sold_count": 53,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/170712-the-subtle-art-of-not-giving-a-f-ck"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 25,
+    "fields": {
+      "created_at": "2026-10-25T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "غرقگی",
+      "title_en": "Flow",
+      "slug": "flow",
+      "author": 23,
+      "category": 2,
+      "description": "«غرقگی» اثری از میهالی چیکسنت‌میهالی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "چه وقت آن‌قدر در کاری غرق می‌شویم که گذر زمان را حس نمی‌کنیم؟ نویسنده از رابطه میان دشواری کار، مهارت و تمرکز می‌گوید."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 25,
+    "fields": {
+      "created_at": "2026-10-25T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1025",
+      "work": 25,
+      "isbn": "9780061339202",
+      "size": "رقعی",
+      "pages": 256,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/612443d40a8442c08c1300cabe6cc070.jpg",
+      "price": 180000,
+      "sale_price": 150000,
+      "stock": 10,
+      "sold_count": 60,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/17501-flow"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 26,
+    "fields": {
+      "created_at": "2026-10-26T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "هوش هیجانی",
+      "title_en": "Emotional Intelligence",
+      "slug": "emotional-intelligence",
+      "author": 24,
+      "category": 2,
+      "description": "«هوش هیجانی» اثری از دانیل گلمن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "چرا گاهی با وجود دانستن راه درست، واکنش دیگری نشان می‌دهیم؟ گلمن نقش شناخت احساسات و همدلی را در تصمیم‌ها و رابطه‌ها بررسی می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 26,
+    "fields": {
+      "created_at": "2026-10-26T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1026",
+      "work": 26,
+      "isbn": "9780553383713",
+      "size": "وزیری",
+      "pages": 288,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "hardcover",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/bd2a4e8e70bd454d9016a29581d57d7c.jpg",
+      "price": 205000,
+      "sale_price": null,
+      "stock": 11,
+      "sold_count": 67,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/9827-emotional-intelligence"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 27,
+    "fields": {
+      "created_at": "2026-10-27T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "انسان خردمند",
+      "title_en": "Sapiens",
+      "slug": "sapiens",
+      "author": 25,
+      "category": 3,
+      "description": "«انسان خردمند» اثری از یووال نوح هراری است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "از گرد آمدن دور آتش تا ساختن شهرها، هراری نقش زبان و باورهای مشترک را در همکاری انسان‌ها دنبال می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 27,
+    "fields": {
+      "created_at": "2026-10-27T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1027",
+      "work": 27,
+      "isbn": "9780062316097",
+      "size": "جیبی",
+      "pages": 320,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/e7249d4795f2499099686dbeea87996f.jpg",
+      "price": 230000,
+      "sale_price": null,
+      "stock": 12,
+      "sold_count": 74,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/976-sapiens-a-brief-history-of-humankind"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 28,
+    "fields": {
+      "created_at": "2026-10-28T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "انسان خداگونه",
+      "title_en": "Homo Deus",
+      "slug": "homo-deus",
+      "author": 25,
+      "category": 3,
+      "description": "«انسان خداگونه» اثری از یووال نوح هراری است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "هراری از آینده‌ای می‌پرسد که در آن الگوریتم‌ها سلیقه و تصمیم‌های ما را پیش‌بینی می‌کنند. در چنین جهانی چه چیزی از اختیار انسان باقی می‌ماند؟"
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 28,
+    "fields": {
+      "created_at": "2026-10-28T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1028",
+      "work": 28,
+      "isbn": "9780062464347",
+      "size": "رقعی",
+      "pages": 352,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/8778666c9e8c46699830e2bc07adca9f.jpg",
+      "price": 255000,
+      "sale_price": 225000,
+      "stock": 13,
+      "sold_count": 81,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1187-homo-deus"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 29,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تاریخچه زمان",
+      "title_en": "A Brief History of Time",
+      "slug": "brief-history-time",
+      "author": 26,
+      "category": 3,
+      "description": "«تاریخچه زمان» اثری از استیون هاوکینگ است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "هاوکینگ با زبانی برای خواننده عمومی از آغاز جهان، سیاه‌چاله‌ها و این پرسش می‌گوید که چرا زمان را فقط در یک جهت تجربه می‌کنیم."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 29,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1029",
+      "work": 29,
+      "isbn": "9780553380163",
+      "size": "وزیری",
+      "pages": 384,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/79f4edab9ed14d4caf9df15599313237.jpg",
+      "price": 280000,
+      "sale_price": null,
+      "stock": 14,
+      "sold_count": 88,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/863-a-brief-history-of-time"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 30,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "اسلحه، میکروب و فولاد",
+      "title_en": "Guns, Germs, and Steel",
+      "slug": "guns-germs-steel",
+      "author": 27,
+      "category": 3,
+      "description": "«اسلحه، میکروب و فولاد» اثری از جرد دایموند است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "دایموند به نقش جغرافیا، کشاورزی و بیماری‌ها در تفاوت مسیر تاریخی جوامع انسانی در قاره‌های گوناگون می‌پردازد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 30,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1030",
+      "work": 30,
+      "isbn": "9780393317558",
+      "size": "جیبی",
+      "pages": 416,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/f463e1aca3db47fcbd28ef41d6cf9e3a.jpg",
+      "price": 305000,
+      "sale_price": null,
+      "stock": 15,
+      "sold_count": 95,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1700-guns-germs-and-steel"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 31,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "راه‌های ابریشم",
+      "title_en": "The Silk Roads",
+      "slug": "silk-roads",
+      "author": 28,
+      "category": 3,
+      "description": "«راه‌های ابریشم» اثری از پیتر فرانکوپن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "فرانکوپن تاریخ جهان را از مسیر شهرها و راه‌هایی روایت می‌کند که قرن‌ها محل رفت‌وآمد بازرگانان، سپاهیان و اندیشه‌ها بوده‌اند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 31,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1031",
+      "work": 31,
+      "isbn": "9781101912379",
+      "size": "رقعی",
+      "pages": 128,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "hardcover",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/95009059197f47edacddf3d4dc0baad8.jpg",
+      "price": 330000,
+      "sale_price": 300000,
+      "stock": 16,
+      "sold_count": 102,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/205645-the-silk-roads"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 32,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تاریخ ایران مدرن",
+      "title_en": "A History of Modern Iran",
+      "slug": "history-of-iran",
+      "author": 29,
+      "category": 3,
+      "description": "«تاریخ ایران مدرن» اثری از یرواند آبراهامیان است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "آبراهامیان تحولات سیاسی ایران معاصر را در پیوند با دگرگونی‌های اجتماعی، شکل‌گیری دولت و نقش گروه‌های مختلف مردم روایت می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 32,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1032",
+      "work": 32,
+      "isbn": "9780521528917",
+      "size": "وزیری",
+      "pages": 160,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/9eeae0ce44e8437dba014e1c4c555d2d.jpg",
+      "price": 355000,
+      "sale_price": null,
+      "stock": 17,
+      "sold_count": 109,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/2214-a-history-of-modern-iran"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 33,
+    "fields": {
+      "created_at": "2026-10-05T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تاریخ فلسفه",
+      "title_en": "The Story of Philosophy",
+      "slug": "story-of-philosophy",
+      "author": 30,
+      "category": 4,
+      "description": "«تاریخ فلسفه» اثری از ویل دورانت است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "ویل دورانت اندیشه‌های فیلسوفان را در کنار زندگی، زمانه و بحث‌هایی روایت می‌کند که پرسش‌های اصلی آن‌ها را شکل داده‌اند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 33,
+    "fields": {
+      "created_at": "2026-10-05T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1033",
+      "work": 33,
+      "isbn": "9780671739164",
+      "size": "جیبی",
+      "pages": 192,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/2f01acb523c5431290810a038bb72d1f.jpg",
+      "price": 380000,
+      "sale_price": null,
+      "stock": 18,
+      "sold_count": 116,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/14197-the-story-of-philosophy"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 34,
+    "fields": {
+      "created_at": "2026-10-06T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "دنیای سوفی",
+      "title_en": "Sophie's World",
+      "slug": "sophies-world",
+      "author": 31,
+      "category": 4,
+      "description": "«دنیای سوفی» اثری از یوستین گردر است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "نامه‌هایی بی‌نام با پرسش‌هایی ساده و عجیب به دست سوفی می‌رسند. جست‌وجوی پاسخ، او را وارد ماجرایی در تاریخ فلسفه می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 34,
+    "fields": {
+      "created_at": "2026-10-06T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1034",
+      "work": 34,
+      "isbn": "9780374530716",
+      "size": "رقعی",
+      "pages": 224,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/7202dbeba6384a519bf319e891a381ed.jpg",
+      "price": 405000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 123,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/329-sophie-s-world"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 35,
+    "fields": {
+      "created_at": "2026-10-07T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "جمهوری",
+      "title_en": "The Republic",
+      "slug": "republic",
+      "author": 32,
+      "category": 4,
+      "description": "«جمهوری» اثری از افلاطون است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "گفت‌وگویی درباره معنای عدالت از زندگی یک فرد به ساختن شهری خیالی می‌رسد و پرسش‌هایی درباره آموزش، قدرت و حقیقت پیش می‌کشد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 35,
+    "fields": {
+      "created_at": "2026-10-07T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1035",
+      "work": 35,
+      "isbn": "9780140455113",
+      "size": "وزیری",
+      "pages": 256,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/9fb542f0e43f4dbc9aae2ffd06b9d451.jpg",
+      "price": 430000,
+      "sale_price": null,
+      "stock": 20,
+      "sold_count": 130,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1163-the-republic"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 36,
+    "fields": {
+      "created_at": "2026-10-08T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تأملات",
+      "title_en": "Meditations",
+      "slug": "meditations",
+      "author": 33,
+      "category": 4,
+      "description": "«تأملات» اثری از مارکوس اورلیوس است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "یادداشت‌های شخصی امپراتور روم درباره خشم، گذر زمان، مسئولیت و آن بخش از زندگی که اختیارش را در دست داریم."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 36,
+    "fields": {
+      "created_at": "2026-10-08T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1036",
+      "work": 36,
+      "isbn": "9780140449334",
+      "size": "جیبی",
+      "pages": 288,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "hardcover",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ec296f0c58364e46801668b85d1d9a3c.jpg",
+      "price": 455000,
+      "sale_price": null,
+      "stock": 21,
+      "sold_count": 17,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1155-meditations"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 37,
+    "fields": {
+      "created_at": "2026-10-09T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "افسانه سیزیف",
+      "title_en": "The Myth of Sisyphus",
+      "slug": "myth-sisyphus",
+      "author": 34,
+      "category": 4,
+      "description": "«افسانه سیزیف» اثری از آلبر کامو است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "کامو از برخورد میل انسان به یافتن معنا با سکوت جهان آغاز می‌کند و در سرگذشت سیزیف به جست‌وجوی راهی برای زیستن می‌پردازد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 37,
+    "fields": {
+      "created_at": "2026-10-09T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1037",
+      "work": 37,
+      "isbn": "9780679733737",
+      "size": "رقعی",
+      "pages": 320,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/905ffb3b75bd4ed8ae2d823fbcb6ba81.jpg",
+      "price": 180000,
+      "sale_price": 150000,
+      "stock": 4,
+      "sold_count": 24,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/586-the-myth-of-sisyphus"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 38,
+    "fields": {
+      "created_at": "2026-10-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "اگزیستانسیالیسم و اصالت بشر",
+      "title_en": "Existentialism Is a Humanism",
+      "slug": "existentialism-humanism",
+      "author": 35,
+      "category": 4,
+      "description": "«اگزیستانسیالیسم و اصالت بشر» اثری از ژان پل سارتر است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "سارتر در دفاع از اگزیستانسیالیسم توضیح می‌دهد چرا انسان را مسئول انتخاب‌هایش می‌داند و آزادی چه نسبتی با دیگران دارد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 38,
+    "fields": {
+      "created_at": "2026-10-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1038",
+      "work": 38,
+      "isbn": "9780300115468",
+      "size": "وزیری",
+      "pages": 352,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/f49b6561700e43e8985c33c039b42885.jpg",
+      "price": 205000,
+      "sale_price": null,
+      "stock": 5,
+      "sold_count": 31,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/987-existentialism-is-a-humanism"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 39,
+    "fields": {
+      "created_at": "2026-10-11T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کدنویسی تمیز",
+      "title_en": "Clean Code",
+      "slug": "clean-code",
+      "author": 36,
+      "category": 5,
+      "description": "«کدنویسی تمیز» اثری از رابرت سی. مارتین است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "رابرت مارتین با بازنویسی نمونه‌های کد نشان می‌دهد انتخاب نام‌ها، اندازه توابع و شیوه نوشتن آزمون‌ها چه اثری بر فهم برنامه دارند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 39,
+    "fields": {
+      "created_at": "2026-10-11T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1039",
+      "work": 39,
+      "isbn": "9780132350884",
+      "size": "جیبی",
+      "pages": 384,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/6a1b7b20894a4f358fd5f5adccbdb21f.jpg",
+      "price": 230000,
+      "sale_price": null,
+      "stock": 6,
+      "sold_count": 38,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/38278-clean-code"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 40,
+    "fields": {
+      "created_at": "2026-10-12T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "برنامه‌نویس عملگرا",
+      "title_en": "The Pragmatic Programmer",
+      "slug": "pragmatic-programmer",
+      "author": 37,
+      "category": 5,
+      "description": "«برنامه‌نویس عملگرا» اثری از اندرو هانت است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "از انتخاب ابزار تا گفت‌وگو با هم‌تیمی‌ها، نویسندگان تجربه‌های روزمره برنامه‌نویسی را به پیشنهادهایی برای بهتر ساختن و نگهداری نرم‌افزار تبدیل می‌کنند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 40,
+    "fields": {
+      "created_at": "2026-10-12T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1040",
+      "work": 40,
+      "isbn": "9780135957059",
+      "size": "رقعی",
+      "pages": 416,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/d142ef037bb9412c864f5c0f1c9edea3.jpg",
+      "price": 255000,
+      "sale_price": 225000,
+      "stock": 7,
+      "sold_count": 45,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/79309-programmer"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 41,
+    "fields": {
+      "created_at": "2026-10-13T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "الگوهای طراحی",
+      "title_en": "Design Patterns",
+      "slug": "design-patterns",
+      "author": 38,
+      "category": 5,
+      "description": "«الگوهای طراحی» اثری از اریش گاما است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "نویسندگان با مثال‌های برنامه‌نویسی شیءگرا به مسئله‌های تکراری طراحی نرم‌افزار می‌پردازند و مزایا و محدودیت‌های هر راه‌حل را بررسی می‌کنند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 41,
+    "fields": {
+      "created_at": "2026-10-13T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1041",
+      "work": 41,
+      "isbn": "9780201633610",
+      "size": "وزیری",
+      "pages": 128,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "hardcover",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ad693903a8e740d2b19f95158615ed23.jpg",
+      "price": 280000,
+      "sale_price": null,
+      "stock": 8,
+      "sold_count": 52,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/88285-design-patterns-in-net"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 42,
+    "fields": {
+      "created_at": "2026-10-14T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "معماری شادمانی",
+      "title_en": "The Architecture of Happiness",
+      "slug": "architecture-of-happiness",
+      "author": 39,
+      "category": 4,
+      "description": "«معماری شادمانی» اثر آلن دوباتن، رابطه میان فضاهای پیرامون و احساس رضایت انسان را بررسی می‌کند. این عنوان و تصویر جلد بر اساس نسخه موجود در ایران‌کتاب در داده نمایشی الی‌بوک ثبت شده است.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "دوباتن از اتاق‌ها، خانه‌ها و خیابان‌ها می‌پرسد که چگونه سلیقه و حال ما را شکل می‌دهند و چرا در بعضی فضاها احساس آرامش می‌کنیم."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 42,
+    "fields": {
+      "created_at": "2026-10-14T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1042",
+      "work": 42,
+      "isbn": "9780134757599",
+      "size": "جیبی",
+      "pages": 160,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/5fc4bf554fdb406a8abb422d415a43f1.jpg",
+      "price": 305000,
+      "sale_price": null,
+      "stock": 9,
+      "sold_count": 59,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/3322-the-architecture-of-happiness"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 43,
+    "fields": {
+      "created_at": "2026-10-15T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "وادارم نکن فکر کنم",
+      "title_en": "Don't Make Me Think",
+      "slug": "dont-make-me-think",
+      "author": 40,
+      "category": 5,
+      "description": "«وادارم نکن فکر کنم» اثری از استیو کروگ است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "استیو کروگ از زاویه دید کسی که با عجله یک صفحه وب را مرور می‌کند، به طراحی منوها، لینک‌ها و آزمون کاربردپذیری می‌پردازد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 43,
+    "fields": {
+      "created_at": "2026-10-15T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1043",
+      "work": 43,
+      "isbn": "9780321965516",
+      "size": "رقعی",
+      "pages": 192,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/c4c7c05a4dc34849a1acd10c32acdc8c.jpg",
+      "price": 330000,
+      "sale_price": 300000,
+      "stock": 10,
+      "sold_count": 66,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/43520-don-t-make-me-think"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 44,
+    "fields": {
+      "created_at": "2026-10-16T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "نوپای ناب",
+      "title_en": "The Lean Startup",
+      "slug": "lean-startup",
+      "author": 41,
+      "category": 5,
+      "description": "«نوپای ناب» اثری از اریک ریس است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "اریک ریس توضیح می‌دهد تیم‌ها چطور می‌توانند با ساختن نمونه‌ای ساده و سنجیدن واکنش مشتری، فرض‌های خود را زودتر بیازمایند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 44,
+    "fields": {
+      "created_at": "2026-10-16T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1044",
+      "work": 44,
+      "isbn": "9780307887894",
+      "size": "وزیری",
+      "pages": 224,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/efeb3e1446114eb399ef71b9f3d75528.jpg",
+      "price": 355000,
+      "sale_price": null,
+      "stock": 11,
+      "sold_count": 73,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1274-the-lean-startup"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 45,
+    "fields": {
+      "created_at": "2026-10-17T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "شب بخیر ماه",
+      "title_en": "Goodnight Moon",
+      "slug": "goodnight-moon",
+      "author": 42,
+      "category": 6,
+      "description": "«شب بخیر ماه» اثری از مارگارت وایز براون است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "در اتاقی آرام، خرگوش کوچک پیش از خواب به ماه و تک‌تک چیزهای دوروبرش شب‌به‌خیر می‌گوید."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 45,
+    "fields": {
+      "created_at": "2026-10-17T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1045",
+      "work": 45,
+      "isbn": "9780064430173",
+      "size": "جیبی",
+      "pages": 256,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [
+        5
+      ],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/00794159377d4183b4e4fcba70abf332.jpg",
+      "price": 380000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 80,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/17171-moon"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 46,
+    "fields": {
+      "created_at": "2026-10-18T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "جایی که وحشی‌ها هستند",
+      "title_en": "Where the Wild Things Are",
+      "slug": "where-wild-things",
+      "author": 43,
+      "category": 6,
+      "description": "«جایی که وحشی‌ها هستند» اثری از موریس سنداک است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "مکس با لباس گرگی‌اش از اتاق خود به سرزمین موجودات وحشی سفر می‌کند و خیلی زود پادشاه آن‌ها می‌شود."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 46,
+    "fields": {
+      "created_at": "2026-10-18T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1046",
+      "work": 46,
+      "isbn": "9780060254926",
+      "size": "رقعی",
+      "pages": 288,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "hardcover",
+      "print_series": 6,
+      "translators": [
+        6
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/e6a60fdff8724074b61a828142dbdd7f.jpg",
+      "price": 405000,
+      "sale_price": 375000,
+      "stock": 13,
+      "sold_count": 87,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/25503-where-the-wild-things-are"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 47,
+    "fields": {
+      "created_at": "2026-10-19T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "ماتیلدا",
+      "title_en": "Matilda",
+      "slug": "matilda",
+      "author": 44,
+      "category": 6,
+      "description": "«ماتیلدا» اثری از رولد دال است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "ماتیلدا عاشق کتاب است و استعدادی دارد که خانواده‌اش نمی‌بینند. آشنایی با معلمی مهربان و مدیری زورگو مسیر زندگی او را عوض می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 47,
+    "fields": {
+      "created_at": "2026-10-19T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1047",
+      "work": 47,
+      "isbn": "9780142410370",
+      "size": "وزیری",
+      "pages": 320,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [
+        7
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/d32697bfe1694b89aefaeb8e735efcab.jpg",
+      "price": 430000,
+      "sale_price": null,
+      "stock": 14,
+      "sold_count": 94,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/328-matilda"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 48,
+    "fields": {
+      "created_at": "2026-10-20T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "چارلی و کارخانه شکلات‌سازی",
+      "title_en": "Charlie and the Chocolate Factory",
+      "slug": "charlie-chocolate",
+      "author": 44,
+      "category": 6,
+      "description": "«چارلی و کارخانه شکلات‌سازی» اثری از رولد دال است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "یک بلیت طلایی چارلی را به کارخانه اسرارآمیز ویلی وانکا می‌برد. پشت هر در، شیرینی تازه‌ای منتظر بچه‌هاست و گاهی هم یک دردسر."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 48,
+    "fields": {
+      "created_at": "2026-10-20T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1048",
+      "work": 48,
+      "isbn": "9780142410318",
+      "size": "جیبی",
+      "pages": 352,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/e0a0791dd28e442faa512791290ab34f.jpg",
+      "price": 455000,
+      "sale_price": null,
+      "stock": 15,
+      "sold_count": 101,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/9394-charlie-and-the-chocolate-factory"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 49,
+    "fields": {
+      "created_at": "2026-10-21T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "کورالاین",
+      "title_en": "Coraline",
+      "slug": "coraline",
+      "author": 45,
+      "category": 6,
+      "description": "«کورالاین» اثری از نیل گیمن است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "کورالاین پشت دری مرموز نسخه‌ای دیگر از خانه‌اش را پیدا می‌کند. آنجا همه‌چیز دلپذیر به نظر می‌رسد، تا وقتی که مادر دیگرش خواسته‌اش را مطرح می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 49,
+    "fields": {
+      "created_at": "2026-10-21T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1049",
+      "work": 49,
+      "isbn": "9780380807345",
+      "size": "رقعی",
+      "pages": 384,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/06c98256a0b941879b5b27aa1031f89c.jpg",
+      "price": 180000,
+      "sale_price": 150000,
+      "stock": 16,
+      "sold_count": 108,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/341-coraline"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 50,
+    "fields": {
+      "created_at": "2026-10-22T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "شگفتی",
+      "title_en": "Wonder",
+      "slug": "wonder",
+      "author": 46,
+      "category": 6,
+      "description": "«شگفتی» اثری از آر. جی. پالاسیو است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "آگوست پس از سال‌ها درس خواندن در خانه وارد مدرسه می‌شود. روایت او، خواهرش و هم‌کلاسی‌هایش تصویرهای متفاوتی از یک سال تحصیلی می‌سازد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 50,
+    "fields": {
+      "created_at": "2026-10-22T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1050",
+      "work": 50,
+      "isbn": "9780375869020",
+      "size": "وزیری",
+      "pages": 416,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/1a9df181c8be4d0fbc0c0623a20aa054.jpg",
+      "price": 205000,
+      "sale_price": null,
+      "stock": 17,
+      "sold_count": 115,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/407-wonder"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 51,
+    "fields": {
+      "created_at": "2026-10-23T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "گزیده اشعار حافظ",
+      "title_en": "Selected Poems of Hafez",
+      "slug": "persian-poems",
+      "author": 47,
+      "category": 7,
+      "description": "«گزیده اشعار حافظ» اثری از حافظ شیرازی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "گزیده‌ای از غزل‌های حافظ که در آن‌ها شور عاشقانه، طنز و انتقاد از ریا کنار هم می‌نشینند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 51,
+    "fields": {
+      "created_at": "2026-10-23T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1051",
+      "work": 51,
+      "isbn": "9780143107286",
+      "size": "جیبی",
+      "pages": 128,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "hardcover",
+      "print_series": 3,
+      "translators": [],
+      "publisher": 1,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/039226c0e857404584e374822de22ae6.jpg",
+      "price": 230000,
+      "sale_price": null,
+      "stock": 18,
+      "sold_count": 122,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/19496-persian-poems"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 52,
+    "fields": {
+      "created_at": "2026-10-24T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "مثنوی معنوی",
+      "title_en": "Masnavi",
+      "slug": "masnavi",
+      "author": 48,
+      "category": 7,
+      "description": "«مثنوی معنوی» اثری از مولانا جلال‌الدین بلخی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "مولانا حکایت‌هایی از آدم‌ها و حیوانات را در هم می‌تند و از دل هر قصه پرسشی درباره عشق، شناخت و رهایی بیرون می‌کشد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 52,
+    "fields": {
+      "created_at": "2026-10-24T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1052",
+      "work": 52,
+      "isbn": "9780140447910",
+      "size": "رقعی",
+      "pages": 160,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/32ae566f391b42f294ea1e87ed5ceeb5.jpg",
+      "price": 255000,
+      "sale_price": 225000,
+      "stock": 19,
+      "sold_count": 129,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/15603-masnavi"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 53,
+    "fields": {
+      "created_at": "2026-10-25T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "رباعیات خیام",
+      "title_en": "Rubaiyat of Omar Khayyam",
+      "slug": "rubaiyat",
+      "author": 49,
+      "category": 7,
+      "description": "«رباعیات خیام» اثری از عمر خیام است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "خیام در چهار مصراع، از کوتاهی عمر و راز هستی به لذت لحظه‌ای می‌رسد که همین حالا در اختیار ماست."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 53,
+    "fields": {
+      "created_at": "2026-10-25T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1053",
+      "work": 53,
+      "isbn": "9780140443844",
+      "size": "وزیری",
+      "pages": 192,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 5,
+      "translators": [],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/269066f3d14343349db29d020dc3de1f.jpg",
+      "price": 280000,
+      "sale_price": null,
+      "stock": 20,
+      "sold_count": 16,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/791-rubaiyat-of-omar-khayyam"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 54,
+    "fields": {
+      "created_at": "2026-10-26T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "هشت کتاب",
+      "title_en": "Eight Books",
+      "slug": "eight-books",
+      "author": 50,
+      "category": 7,
+      "description": "«هشت کتاب» اثری از سهراب سپهری است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "با ورق زدن هشت مجموعه شعر سپهری، می‌توان تغییر نگاه او به طبیعت، تنهایی و زندگی روزمره را دنبال کرد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 54,
+    "fields": {
+      "created_at": "2026-10-26T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1054",
+      "work": 54,
+      "isbn": "9789643510220",
+      "size": "جیبی",
+      "pages": 224,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 6,
+      "translators": [],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/70d42f2ee13349f2ad8edcf786d3f49f.jpg",
+      "price": 305000,
+      "sale_price": null,
+      "stock": 21,
+      "sold_count": 23,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/11447-eight-books"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 55,
+    "fields": {
+      "created_at": "2026-10-27T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "تولدی دیگر",
+      "title_en": "Another Birth",
+      "slug": "born-two",
+      "author": 51,
+      "category": 7,
+      "description": "«تولدی دیگر» اثری از فروغ فرخزاد است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "در این مجموعه، فروغ از عشق، تنهایی و میل به دوباره زیستن می‌نویسد. تصویرهای آشنای خانه و کوچه در شعرهای او معنایی شخصی پیدا می‌کنند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 55,
+    "fields": {
+      "created_at": "2026-10-27T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1055",
+      "work": 55,
+      "isbn": "9789644480010",
+      "size": "رقعی",
+      "pages": 256,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 7,
+      "translators": [],
+      "publisher": 5,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ac6bda91a19640caa79b59afc3f4a9f1.jpg",
+      "price": 330000,
+      "sale_price": 300000,
+      "stock": 4,
+      "sold_count": 30,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/39912-another-birth"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 56,
+    "fields": {
+      "created_at": "2026-10-28T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "ماهی سیاه کوچولو",
+      "title_en": "The Little Black Fish",
+      "slug": "black-fish",
+      "author": 52,
+      "category": 6,
+      "description": "«ماهی سیاه کوچولو» اثری از صمد بهرنگی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "ماهی کوچکی از زندگی در جویبار خسته می‌شود و برای دیدن انتهای آب راه می‌افتد. هر برخورد تازه او را با معنای دیگری از ترس و شجاعت روبه‌رو می‌کند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 56,
+    "fields": {
+      "created_at": "2026-10-28T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1056",
+      "work": 56,
+      "isbn": "9789643053710",
+      "size": "وزیری",
+      "pages": 288,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "hardcover",
+      "print_series": 8,
+      "translators": [
+        8
+      ],
+      "publisher": 6,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/081277f23e95461685606ca12cae2755.jpg",
+      "price": 355000,
+      "sale_price": null,
+      "stock": 0,
+      "sold_count": 37,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/13018-little-black-fish"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 57,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "صفر تا یک",
+      "title_en": "Zero to One",
+      "slug": "zero-to-one",
+      "author": 53,
+      "category": 8,
+      "description": "«صفر تا یک» اثری از پیتر تیل است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.3",
+      "is_featured": false,
+      "summary": "پیتر تیل از تجربه ساخت شرکت‌های فناوری می‌گوید و می‌پرسد چطور می‌توان ایده‌ای را پیدا کرد که هنوز کسی جدی نگرفته است."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 57,
+    "fields": {
+      "created_at": "2026-10-01T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1057",
+      "work": 57,
+      "isbn": "9780804139298",
+      "size": "جیبی",
+      "pages": 320,
+      "publish_year_sh": 1402,
+      "publish_year_ad": 2023,
+      "cover_type": "paperback",
+      "print_series": 1,
+      "translators": [
+        1
+      ],
+      "publisher": 7,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/403d285cf64947e0a7bf624310457ee1.jpg",
+      "price": 380000,
+      "sale_price": null,
+      "stock": 6,
+      "sold_count": 44,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/725-zero-to-one"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 58,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "روان‌شناسی پول",
+      "title_en": "The Psychology of Money",
+      "slug": "psychology-money",
+      "author": 54,
+      "category": 8,
+      "description": "«روان‌شناسی پول» اثری از مورگان هاوزل است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.7",
+      "is_featured": false,
+      "summary": "هاوزل در روایت‌هایی کوتاه نشان می‌دهد تجربه شخصی، شانس و ترس از دست دادن چطور نگاه آدم‌ها به پول را شکل می‌دهند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 58,
+    "fields": {
+      "created_at": "2026-10-02T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1058",
+      "work": 58,
+      "isbn": "9780857197689",
+      "size": "رقعی",
+      "pages": 352,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 8,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/4af8d62de5464eb488407a3036959b97.jpg",
+      "price": 405000,
+      "sale_price": 375000,
+      "stock": 7,
+      "sold_count": 51,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/39569-the-psychology-of-money"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 59,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "پدر پولدار پدر بی‌پول",
+      "title_en": "Rich Dad Poor Dad",
+      "slug": "rich-dad-poor-dad",
+      "author": 55,
+      "category": 8,
+      "description": "«پدر پولدار پدر بی‌پول» اثری از رابرت کیوساکی است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "3.7",
+      "is_featured": false,
+      "summary": "کیوساکی با روایت دو نگاه متفاوت به کار و پول، از باورهایی می‌گوید که در خانواده درباره درآمد، دارایی و بدهی شکل می‌گیرند."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 59,
+    "fields": {
+      "created_at": "2026-10-03T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1059",
+      "work": 59,
+      "isbn": "9781612680194",
+      "size": "وزیری",
+      "pages": 384,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 9,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/c75dfa4601354c2a8563ebc4a0ab7506.jpg",
+      "price": 430000,
+      "sale_price": null,
+      "stock": 8,
+      "sold_count": 58,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/2187-rich-dad-poor-dad"
+    }
+  },
+  {
+    "model": "catalog.work",
+    "pk": 60,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "title_fa": "سرمایه‌گذار هوشمند",
+      "title_en": "The Intelligent Investor",
+      "slug": "intelligent-investor",
+      "author": 56,
+      "category": 8,
+      "description": "«سرمایه‌گذار هوشمند» اثری از بنجامین گراهام است؛ کتابی برای خوانندگانی که به دنبال تجربه‌ای عمیق، روان و ماندگار هستند. در الی‌بوک می‌توانید مشخصات نسخه‌ها و ترجمه‌های گوناگون این عنوان را مقایسه کنید.",
+      "rating": "4.0",
+      "is_featured": false,
+      "summary": "گراهام در بررسی رفتار سرمایه‌گذاران، میان قیمت بازار و ارزش یک کسب‌وکار تفاوت می‌گذارد و مفهوم حاشیه اطمینان را شرح می‌دهد."
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 60,
+    "fields": {
+      "created_at": "2026-10-04T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1060",
+      "work": 60,
+      "isbn": "9780060555665",
+      "size": "جیبی",
+      "pages": 416,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "paperback",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 10,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/ac0f24547b2c4444b5717b9267d05383.jpg",
+      "price": 455000,
+      "sale_price": null,
+      "stock": 9,
+      "sold_count": 65,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/26810-the-intelligent-investor"
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 61,
+    "fields": {
+      "created_at": "2026-11-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1061",
+      "work": 1,
+      "isbn": "978600000100",
+      "size": "رقعی",
+      "pages": 136,
+      "publish_year_sh": 1403,
+      "publish_year_ad": 2024,
+      "cover_type": "paperback",
+      "print_series": 2,
+      "translators": [
+        2
+      ],
+      "publisher": 2,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/1e377b8aa83646e18e7455f2cca796f7.jpg",
+      "price": 210000,
+      "sale_price": null,
+      "stock": 8,
+      "sold_count": 40,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1036-the-death-of-ivan-ilyich"
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 62,
+    "fields": {
+      "created_at": "2026-11-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1062",
+      "work": 1,
+      "isbn": "978600000101",
+      "size": "جیبی",
+      "pages": 160,
+      "publish_year_sh": 1404,
+      "publish_year_ad": 2025,
+      "cover_type": "paperback",
+      "print_series": 3,
+      "translators": [
+        3
+      ],
+      "publisher": 3,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/e933d15ee08144289a770a35d427552a.jpg",
+      "price": 235000,
+      "sale_price": 215000,
+      "stock": 11,
+      "sold_count": 55,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1036-the-death-of-ivan-ilyich"
+    }
+  },
+  {
+    "model": "catalog.edition",
+    "pk": 63,
+    "fields": {
+      "created_at": "2026-11-10T10:00:00Z",
+      "updated_at": "2026-11-20T10:00:00Z",
+      "book_code": "1063",
+      "work": 1,
+      "isbn": "978600000102",
+      "size": "پالتویی",
+      "pages": 184,
+      "publish_year_sh": 1405,
+      "publish_year_ad": 2026,
+      "cover_type": "hardcover",
+      "print_series": 4,
+      "translators": [
+        4
+      ],
+      "publisher": 4,
+      "cover": "",
+      "cover_url": "https://img.iranketab.ir/img/225x330?pic=www.iranketab.ir/Images/ProductImages/e2ec55bf4288444f86ee5ae46480d72b.jpg",
+      "price": 260000,
+      "sale_price": null,
+      "stock": 14,
+      "sold_count": 70,
+      "is_active": true,
+      "source_url": "https://www.iranketab.ir/book/1036-the-death-of-ivan-ilyich"
+    }
+  },
+  {
+    "model": "articles.article",
+    "pk": 1,
+    "fields": {
+      "title": "راهنمای انتخاب بهترین ترجمه",
+      "slug": "choosing-translation",
+      "excerpt": "چطور ترجمه مناسب یک کتاب را انتخاب کنیم؟ نام مترجم تنها معیار نیست. چند صفحه از متن، سابقه مترجم، ویرایش و اطلاعات ناشر را کنار هم بگذارید. در الی‌بوک",
+      "body": "چطور ترجمه مناسب یک کتاب را انتخاب کنیم؟ نام مترجم تنها معیار نیست. چند صفحه از متن، سابقه مترجم، ویرایش و اطلاعات ناشر را کنار هم بگذارید. در الی‌بوک نسخه‌های متفاوت یک عنوان در یک صفحه جمع شده‌اند تا مقایسه ساده‌تر باشد.",
+      "image": "",
+      "image_url": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1400&q=85",
+      "author": null,
+      "is_published": true,
+      "is_featured": true,
+      "published_at": "2026-11-18T10:00:00Z"
+    }
+  },
+  {
+    "model": "articles.article",
+    "pk": 2,
+    "fields": {
+      "title": "چطور عادت مطالعه روزانه بسازیم؟",
+      "slug": "daily-reading-habit",
+      "excerpt": "ساختن عادت مطالعه بیشتر از انگیزه، به محیط و زمان‌بندی وابسته است. با ده دقیقه ثابت در روز شروع کنید، کتاب را در دسترس بگذارید و انتخاب بعدی را پیش از",
+      "body": "ساختن عادت مطالعه بیشتر از انگیزه، به محیط و زمان‌بندی وابسته است. با ده دقیقه ثابت در روز شروع کنید، کتاب را در دسترس بگذارید و انتخاب بعدی را پیش از پایان کتاب فعلی مشخص کنید.",
+      "image": "",
+      "image_url": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1400&q=85",
+      "author": null,
+      "is_published": true,
+      "is_featured": false,
+      "published_at": "2026-11-17T10:00:00Z"
+    }
+  },
+  {
+    "model": "articles.article",
+    "pk": 3,
+    "fields": {
+      "title": "کلاسیک‌ها هنوز با ما حرف می‌زنند",
+      "slug": "reading-classics",
+      "excerpt": "کتاب‌های کلاسیک از گذشته آمده‌اند، اما پرسش‌هایشان هنوز زنده است: چگونه انتخاب کنیم، با تنهایی چه کنیم و در برابر تغییر چه کسی باشیم؟ راه ورود به این جهان، از یک کتاب کوتاه و ترجمه‌ای روان می‌گذرد.",
+      "body": "بعضی کتاب‌ها سال‌ها و حتی قرن‌ها پیش نوشته شده‌اند، اما هنگام خواندنشان احساس می‌کنیم نویسنده روبه‌روی ما نشسته و از زندگی امروزمان حرف می‌زند. این همان ویژگی اصلی آثار کلاسیک است: آن‌ها در یک دوره تاریخی متوقف نمی‌شوند و هر نسل می‌تواند پرسش‌های تازه‌ای از دلشان بیرون بکشد.\n\nکلاسیک‌ها جواب‌های آماده به ما نمی‌دهند. آن‌ها درباره ترس، عشق، قدرت، تنهایی، انتخاب و مسئولیت موقعیت‌هایی می‌سازند که مجبورمان می‌کند کمی آهسته‌تر فکر کنیم. به همین دلیل است که مرگ ایوان ایلیچ، جنایت و مکافات یا نمایشنامه‌های شکسپیر هنوز برای خواننده امروز آشنا و گاهی تکان‌دهنده‌اند؛ آدم‌هایشان با مسئله‌هایی درگیرند که شکلشان عوض شده، اما از زندگی ما حذف نشده‌اند.\n\nخواندن یک اثر کلاسیک همچنین راهی برای دیدن ریشه بسیاری از داستان‌های معاصر است. شخصیت‌ها، کشمکش‌ها و حتی جمله‌هایی که امروز در رمان‌ها و فیلم‌ها می‌بینیم، اغلب گفت‌وگویی پنهان با آثار قدیمی‌تر دارند. وقتی آن سرچشمه‌ها را می‌شناسیم، لایه‌های بیشتری از ادبیات و هنر امروز برایمان روشن می‌شود.\n\nبرای شروع لازم نیست سراغ قطورترین یا دشوارترین کتاب برویم. یک رمان کوتاه، مجموعه داستان یا نمایشنامه انتخاب بهتری است. موضوعی را برگزینید که واقعاً کنجکاوتان می‌کند، روزی چند صفحه بخوانید و اگر مقدمه کتاب طولانی است، آن را به بعد از پایان داستان موکول کنید تا لذت کشف از بین نرود.\n\nترجمه و نسخه مناسب نیز تجربه خواندن را تغییر می‌دهد. چند صفحه از ترجمه‌های مختلف را مقایسه کنید، به روانی زبان، ویرایش، توضیحات مترجم و کیفیت چاپ توجه کنید. بهترین ترجمه همیشه مشهورترین نام نیست؛ نسخه‌ای مناسب شماست که میان دقت و خوانایی تعادل برقرار کند.\n\nکلاسیک خواندن مسابقه یا وظیفه فرهنگی نیست. گفت‌وگویی آرام با تجربه انسان‌هایی است که پیش از ما زندگی کرده‌اند و چیزی از خودشان در کلمات جا گذاشته‌اند. کافی است با کتابی درست و زمانی کوتاه شروع کنیم؛ باقی مسیر را خود داستان نشانمان می‌دهد.",
+      "image": "",
+      "image_url": "/static/images/classic-literature-editorial.webp",
+      "author": null,
+      "is_published": true,
+      "is_featured": false,
+      "published_at": "2026-11-16T10:00:00Z"
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 1001,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "first_name": "مریم",
+      "last_name": "نیک‌پی",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T10:00:00Z",
+      "email": "maryam.reader@elibook.local",
+      "phone": null,
+      "birth_date": null,
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 1002,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "first_name": "علی",
+      "last_name": "راد",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T10:00:00Z",
+      "email": "ali.reader@elibook.local",
+      "phone": null,
+      "birth_date": null,
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 1003,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "first_name": "سارا",
+      "last_name": "مهرگان",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T10:00:00Z",
+      "email": "sara.reader@elibook.local",
+      "phone": null,
+      "birth_date": null,
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10001,
+    "fields": {
+      "work": 1,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «مرگ ایوان ایلیچ» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10002,
+    "fields": {
+      "work": 1,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10003,
+    "fields": {
+      "work": 1,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10004,
+    "fields": {
+      "work": 2,
+      "user": 1001,
+      "body": "«جنایت و مکافات» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10005,
+    "fields": {
+      "work": 2,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10006,
+    "fields": {
+      "work": 2,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10007,
+    "fields": {
+      "work": 3,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «برادران کارامازوف» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10008,
+    "fields": {
+      "work": 3,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10009,
+    "fields": {
+      "work": 3,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10010,
+    "fields": {
+      "work": 4,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «صد سال تنهایی» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10011,
+    "fields": {
+      "work": 4,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10012,
+    "fields": {
+      "work": 4,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10013,
+    "fields": {
+      "work": 5,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «بوف کور» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10014,
+    "fields": {
+      "work": 5,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10015,
+    "fields": {
+      "work": 5,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10016,
+    "fields": {
+      "work": 6,
+      "user": 1001,
+      "body": "«شازده کوچولو» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10017,
+    "fields": {
+      "work": 6,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10018,
+    "fields": {
+      "work": 6,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10019,
+    "fields": {
+      "work": 7,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «مسخ» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10020,
+    "fields": {
+      "work": 7,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10021,
+    "fields": {
+      "work": 7,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10022,
+    "fields": {
+      "work": 8,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «پیرمرد و دریا» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10023,
+    "fields": {
+      "work": 8,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10024,
+    "fields": {
+      "work": 8,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10025,
+    "fields": {
+      "work": 9,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «گتسبی بزرگ» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10026,
+    "fields": {
+      "work": 9,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10027,
+    "fields": {
+      "work": 9,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10028,
+    "fields": {
+      "work": 10,
+      "user": 1001,
+      "body": "«قلعه حیوانات» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10029,
+    "fields": {
+      "work": 10,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10030,
+    "fields": {
+      "work": 10,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10031,
+    "fields": {
+      "work": 11,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «۱۹۸۴» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10032,
+    "fields": {
+      "work": 11,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10033,
+    "fields": {
+      "work": 11,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10034,
+    "fields": {
+      "work": 12,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «ناتور دشت» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10035,
+    "fields": {
+      "work": 12,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10036,
+    "fields": {
+      "work": 12,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10037,
+    "fields": {
+      "work": 13,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «غرور و تعصب» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10038,
+    "fields": {
+      "work": 13,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10039,
+    "fields": {
+      "work": 13,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10040,
+    "fields": {
+      "work": 14,
+      "user": 1001,
+      "body": "«بلندی‌های بادگیر» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10041,
+    "fields": {
+      "work": 14,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10042,
+    "fields": {
+      "work": 14,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10043,
+    "fields": {
+      "work": 15,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «کشتن مرغ مقلد» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10044,
+    "fields": {
+      "work": 15,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10045,
+    "fields": {
+      "work": 15,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10046,
+    "fields": {
+      "work": 16,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «کیمیاگر» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10047,
+    "fields": {
+      "work": 16,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10048,
+    "fields": {
+      "work": 16,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10049,
+    "fields": {
+      "work": 17,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «کتابخانه نیمه‌شب» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10050,
+    "fields": {
+      "work": 17,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10051,
+    "fields": {
+      "work": 17,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10052,
+    "fields": {
+      "work": 18,
+      "user": 1001,
+      "body": "«دزد کتاب» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10053,
+    "fields": {
+      "work": 18,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10054,
+    "fields": {
+      "work": 18,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10055,
+    "fields": {
+      "work": 19,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «انسان در جست‌وجوی معنا» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10056,
+    "fields": {
+      "work": 19,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10057,
+    "fields": {
+      "work": 19,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10058,
+    "fields": {
+      "work": 20,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «تفکر سریع و کند» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10059,
+    "fields": {
+      "work": 20,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10060,
+    "fields": {
+      "work": 20,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10061,
+    "fields": {
+      "work": 21,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «عادت‌های اتمی» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10062,
+    "fields": {
+      "work": 21,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10063,
+    "fields": {
+      "work": 21,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10064,
+    "fields": {
+      "work": 22,
+      "user": 1001,
+      "body": "«قدرت عادت» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10065,
+    "fields": {
+      "work": 22,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10066,
+    "fields": {
+      "work": 22,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10067,
+    "fields": {
+      "work": 23,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «کار عمیق» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10068,
+    "fields": {
+      "work": 23,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10069,
+    "fields": {
+      "work": 23,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10070,
+    "fields": {
+      "work": 24,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «هنر ظریف بی‌خیالی» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10071,
+    "fields": {
+      "work": 24,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10072,
+    "fields": {
+      "work": 24,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10073,
+    "fields": {
+      "work": 25,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «غرقگی» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10074,
+    "fields": {
+      "work": 25,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10075,
+    "fields": {
+      "work": 25,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10076,
+    "fields": {
+      "work": 26,
+      "user": 1001,
+      "body": "«هوش هیجانی» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10077,
+    "fields": {
+      "work": 26,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10078,
+    "fields": {
+      "work": 26,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10079,
+    "fields": {
+      "work": 27,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «انسان خردمند» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10080,
+    "fields": {
+      "work": 27,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10081,
+    "fields": {
+      "work": 27,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10082,
+    "fields": {
+      "work": 28,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «انسان خداگونه» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10083,
+    "fields": {
+      "work": 28,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10084,
+    "fields": {
+      "work": 28,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10085,
+    "fields": {
+      "work": 29,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «تاریخچه زمان» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10086,
+    "fields": {
+      "work": 29,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10087,
+    "fields": {
+      "work": 29,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10088,
+    "fields": {
+      "work": 30,
+      "user": 1001,
+      "body": "«اسلحه، میکروب و فولاد» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10089,
+    "fields": {
+      "work": 30,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10090,
+    "fields": {
+      "work": 30,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10091,
+    "fields": {
+      "work": 31,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «راه‌های ابریشم» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10092,
+    "fields": {
+      "work": 31,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10093,
+    "fields": {
+      "work": 31,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10094,
+    "fields": {
+      "work": 32,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «تاریخ ایران مدرن» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10095,
+    "fields": {
+      "work": 32,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10096,
+    "fields": {
+      "work": 32,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10097,
+    "fields": {
+      "work": 33,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «تاریخ فلسفه» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10098,
+    "fields": {
+      "work": 33,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10099,
+    "fields": {
+      "work": 33,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10100,
+    "fields": {
+      "work": 34,
+      "user": 1001,
+      "body": "«دنیای سوفی» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10101,
+    "fields": {
+      "work": 34,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10102,
+    "fields": {
+      "work": 34,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10103,
+    "fields": {
+      "work": 35,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «جمهوری» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10104,
+    "fields": {
+      "work": 35,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10105,
+    "fields": {
+      "work": 35,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10106,
+    "fields": {
+      "work": 36,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «تأملات» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10107,
+    "fields": {
+      "work": 36,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10108,
+    "fields": {
+      "work": 36,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10109,
+    "fields": {
+      "work": 37,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «افسانه سیزیف» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10110,
+    "fields": {
+      "work": 37,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10111,
+    "fields": {
+      "work": 37,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10112,
+    "fields": {
+      "work": 38,
+      "user": 1001,
+      "body": "«اگزیستانسیالیسم و اصالت بشر» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10113,
+    "fields": {
+      "work": 38,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10114,
+    "fields": {
+      "work": 38,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10115,
+    "fields": {
+      "work": 39,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «کدنویسی تمیز» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10116,
+    "fields": {
+      "work": 39,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10117,
+    "fields": {
+      "work": 39,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10118,
+    "fields": {
+      "work": 40,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «برنامه‌نویس عملگرا» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10119,
+    "fields": {
+      "work": 40,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10120,
+    "fields": {
+      "work": 40,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10121,
+    "fields": {
+      "work": 41,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «الگوهای طراحی» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10122,
+    "fields": {
+      "work": 41,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10123,
+    "fields": {
+      "work": 41,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10124,
+    "fields": {
+      "work": 42,
+      "user": 1001,
+      "body": "«معماری شادمانی» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10125,
+    "fields": {
+      "work": 42,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10126,
+    "fields": {
+      "work": 42,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10127,
+    "fields": {
+      "work": 43,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «وادارم نکن فکر کنم» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10128,
+    "fields": {
+      "work": 43,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10129,
+    "fields": {
+      "work": 43,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10130,
+    "fields": {
+      "work": 44,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «نوپای ناب» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10131,
+    "fields": {
+      "work": 44,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10132,
+    "fields": {
+      "work": 44,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10133,
+    "fields": {
+      "work": 45,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «شب بخیر ماه» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10134,
+    "fields": {
+      "work": 45,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10135,
+    "fields": {
+      "work": 45,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10136,
+    "fields": {
+      "work": 46,
+      "user": 1001,
+      "body": "«جایی که وحشی‌ها هستند» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10137,
+    "fields": {
+      "work": 46,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10138,
+    "fields": {
+      "work": 46,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10139,
+    "fields": {
+      "work": 47,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «ماتیلدا» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10140,
+    "fields": {
+      "work": 47,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10141,
+    "fields": {
+      "work": 47,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10142,
+    "fields": {
+      "work": 48,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «چارلی و کارخانه شکلات‌سازی» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10143,
+    "fields": {
+      "work": 48,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10144,
+    "fields": {
+      "work": 48,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10145,
+    "fields": {
+      "work": 49,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «کورالاین» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10146,
+    "fields": {
+      "work": 49,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10147,
+    "fields": {
+      "work": 49,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10148,
+    "fields": {
+      "work": 50,
+      "user": 1001,
+      "body": "«شگفتی» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10149,
+    "fields": {
+      "work": 50,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10150,
+    "fields": {
+      "work": 50,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10151,
+    "fields": {
+      "work": 51,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «گزیده اشعار حافظ» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10152,
+    "fields": {
+      "work": 51,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10153,
+    "fields": {
+      "work": 51,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10154,
+    "fields": {
+      "work": 52,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «مثنوی معنوی» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10155,
+    "fields": {
+      "work": 52,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10156,
+    "fields": {
+      "work": 52,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10157,
+    "fields": {
+      "work": 53,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «رباعیات خیام» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10158,
+    "fields": {
+      "work": 53,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10159,
+    "fields": {
+      "work": 53,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10160,
+    "fields": {
+      "work": 54,
+      "user": 1001,
+      "body": "«هشت کتاب» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10161,
+    "fields": {
+      "work": 54,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10162,
+    "fields": {
+      "work": 54,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10163,
+    "fields": {
+      "work": 55,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «تولدی دیگر» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10164,
+    "fields": {
+      "work": 55,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10165,
+    "fields": {
+      "work": 55,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10166,
+    "fields": {
+      "work": 56,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «ماهی سیاه کوچولو» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10167,
+    "fields": {
+      "work": 56,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10168,
+    "fields": {
+      "work": 56,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10169,
+    "fields": {
+      "work": 57,
+      "user": 1001,
+      "body": "نثر روان و ایده‌های کتاب برایم جذاب بود. «صفر تا یک» از آن کتاب‌هایی است که بعد از تمام شدن هم ذهن را درگیر نگه می‌دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10170,
+    "fields": {
+      "work": 57,
+      "user": 1002,
+      "body": "چاپ تمیز و خوانایی خوبی داشت. روایت کتاب منسجم است و برای آشنایی با موضوع، نقطه شروع قابل اعتمادی به نظر می‌رسد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10171,
+    "fields": {
+      "work": 57,
+      "user": 1003,
+      "body": "بعضی بخش‌ها می‌توانست کوتاه‌تر باشد، اما در مجموع از خواندنش لذت بردم و نکته‌های زیادی برای یادداشت کردن داشت.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10172,
+    "fields": {
+      "work": 58,
+      "user": 1001,
+      "body": "«روان‌شناسی پول» را با انتظار زیادی شروع کردم و خوشبختانه ناامید نشدم. لحن اثر صمیمی است و ریتم خوبی دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10173,
+    "fields": {
+      "work": 58,
+      "user": 1002,
+      "body": "کتابی خوش‌خوان و فکرشده است. ترجمه روان بود و مفاهیم بدون پیچیدگی اضافه منتقل شده‌اند.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10174,
+    "fields": {
+      "work": 58,
+      "user": 1003,
+      "body": "شروع کتاب کمی آرام است، ولی هرچه جلوتر می‌رود جذاب‌تر می‌شود. برای خواندن دوباره هم انتخابش می‌کنم.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10175,
+    "fields": {
+      "work": 59,
+      "user": 1001,
+      "body": "بیشتر از همه، نگاه متفاوت نویسنده در «پدر پولدار پدر بی‌پول» را دوست داشتم. کتاب فرصت خوبی برای مکث و دوباره فکر کردن می‌دهد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10176,
+    "fields": {
+      "work": 59,
+      "user": 1002,
+      "body": "کیفیت محتوا خوب است و فصل‌بندی کمک می‌کند کتاب را با تمرکز بیشتری دنبال کنید. تجربه خواندن رضایت‌بخشی بود.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10177,
+    "fields": {
+      "work": 59,
+      "user": 1003,
+      "body": "همه بخش‌ها به یک اندازه قوی نیستند، بااین‌حال ایده اصلی ارزش خواندن دارد و گفت‌وگوهای خوبی ایجاد می‌کند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10178,
+    "fields": {
+      "work": 60,
+      "user": 1001,
+      "body": "از آن کتاب‌هایی بود که خیلی زود با فضای آن ارتباط گرفتم. «سرمایه‌گذار هوشمند» هم سرگرم‌کننده است و هم حرفی برای گفتن دارد.",
+      "rating": 5,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10179,
+    "fields": {
+      "work": 60,
+      "user": 1002,
+      "body": "انتخاب واژه‌ها و ریتم متن را دوست داشتم. نسخه‌ای که خواندم کیفیت مناسبی داشت و چشم را خسته نمی‌کرد.",
+      "rating": 4,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "reviews.review",
+    "pk": 10180,
+    "fields": {
+      "work": 60,
+      "user": 1003,
+      "body": "کتاب خوب و قابل پیشنهادی است؛ فقط در میانه کمی افت ریتم دارد. پایان‌بندی دوباره جذابیت را برمی‌گرداند.",
+      "rating": 3,
+      "is_approved": true,
+      "created_at": "2026-11-20T10:00:00Z"
+    }
+  }
+]

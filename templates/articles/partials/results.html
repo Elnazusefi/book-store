@@ -1,0 +1,45 @@
+<p class="sr-only" data-article-count>
+  {{ page_obj.paginator.count|persian_digits }} مقاله{% if query %} برای «{{ query }}»{% endif %} پیدا شد.
+</p>
+
+<div dir="ltr" class="article-grid grid grid-cols-1 gap-6 lg:grid-cols-2" role="list">
+  {% for article in page_obj %}
+    <article class="article-card card group grid h-full grid-cols-[9rem_minmax(0,1fr)] items-center gap-3 overflow-hidden p-3 transition duration-200 hover:border-primary/20 hover:shadow-soft sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-4 sm:p-4 xl:grid-cols-[18rem_minmax(0,1fr)]" role="listitem">
+      <a href="{{ article.get_absolute_url }}" class="block aspect-[8/5] w-full overflow-hidden rounded-2xl bg-secondary/35" tabindex="-1" aria-hidden="true">
+        {% if article.image_src %}
+          <img
+            src="{{ article.image_src }}"
+            alt=""
+            loading="lazy"
+            width="1400"
+            height="875"
+            class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+          >
+        {% endif %}
+      </a>
+      <div dir="rtl" class="article-card__body flex h-full min-w-0 flex-col py-1 sm:py-2">
+        <div class="text-right text-xs text-muted">
+          <time datetime="{{ article.published_at|date:'c' }}" class="tabular-nums">{{ article.published_at|jalali_date }}</time>
+        </div>
+        <h2 class="article-card__title mt-2 text-lg font-bold leading-7 text-primary sm:text-xl sm:leading-8">
+          <a href="{{ article.get_absolute_url }}" class="transition hover:text-accent focus-visible:text-accent">{{ article.title|persian_digits }}</a>
+        </h2>
+        <p class="article-card__excerpt mt-1 text-sm leading-7 text-muted">{{ article.excerpt|truncate_words:20|persian_digits }}</p>
+        <div class="mt-auto pt-2">
+          <a href="{{ article.get_absolute_url }}" class="-me-2 inline-flex min-h-11 w-fit items-center gap-2 rounded-xl px-2 py-2 text-sm font-bold text-primary transition hover:bg-secondary/50 hover:text-accent" aria-label="مطالعه جزئیات {{ article.title }}">
+            مطالعه جزئیات
+            <i data-lucide="arrow-left" aria-hidden="true" class="size-4"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+  {% empty %}
+    <div class="card col-span-full py-16 text-center" role="status">
+      <i data-lucide="search-x" aria-hidden="true" class="mx-auto size-10 text-muted"></i>
+      <h2 class="mt-4 text-xl font-bold text-primary">مقاله‌ای پیدا نشد</h2>
+      <p class="mt-2 text-muted">عبارت کوتاه‌تر یا موضوع دیگری را امتحان کنید.</p>
+    </div>
+  {% endfor %}
+</div>
+
+{% include 'partials/pagination.html' %}

@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block title %}ورود یا ثبت‌نام | الی‌بوک{% endblock %}
+{% block content %}
+<section class="auth-page">
+  <div class="container-site">
+    <div class="auth-shell">
+      {% include 'accounts/partials/auth_showcase.html' with mode='otp' %}
+      <div class="auth-form-panel" data-auth-panel>
+        {% if stage == 'verify' %}
+          <div class="mb-6">
+            <span class="auth-kicker">مرحله ۲ از ۲</span>
+            <h1 class="mt-3 text-3xl font-bold leading-snug text-primary sm:text-4xl">کد تأیید را وارد کنید</h1>
+            <p class="mt-3 leading-7 text-muted">کد تأیید به <bdi dir="ltr" class="font-bold text-primary">{{ challenge.phone|persian_phone }}</bdi> پیامک شد</p>
+          </div>
+
+          {% if dev_code %}
+            <div class="otp-dev-code" role="status" aria-live="polite">
+              <span><i data-lucide="flask-conical" class="size-5" aria-hidden="true"></i>حالت توسعه</span>
+              <p>در نسخه واقعی این کد با پیامک ارسال می‌شود.</p>
+              <strong dir="ltr" aria-label="کد آزمایشی {{ dev_code }}">{{ dev_code|persian_digits }}</strong>
+            </div>
+          {% endif %}
+
+          <form method="post" class="mt-5 space-y-4" data-auth-form data-auto-submit-code novalidate>
+            {% csrf_token %}
+            <input type="hidden" name="action" value="verify_code">
+            {% include 'partials/form_fields.html' with form=verify_form %}
+            <button class="btn-primary auth-submit w-full" data-submit-button data-submitting-label="در حال بررسی…">تأیید و ادامه</button>
+          </form>
+
+          <div class="otp-actions">
+            <form method="post" data-resend-form data-remaining-seconds="{{ remaining_seconds }}">
+              {% csrf_token %}
+              <input type="hidden" name="action" value="resend_code">
+              <button type="submit" class="otp-link" data-resend-button{% if remaining_seconds %} disabled{% endif %}>
+                <span data-resend-label>{% if remaining_seconds %}ارسال مجدد تا {{ remaining_seconds|minute_countdown }}{% else %}ارسال دوباره کد{% endif %}</span>
+              </button>
+            </form>
+            <form method="post">
+              {% csrf_token %}
+              <input type="hidden" name="action" value="change_phone">
+              <button type="submit" class="otp-link">ویرایش شماره موبایل</button>
+            </form>
+          </div>
+        {% else %}
+          <div class="mb-6">
+            <span class="auth-kicker">ورود و ثبت‌نام</span>
+            <p class="mt-3 leading-7 text-muted">جهت ورود یا ثبت نام موبایل خود را وارد کنید.</p>
+          </div>
+          <form method="post" class="space-y-4" data-auth-form novalidate>
+            {% csrf_token %}
+            <input type="hidden" name="action" value="request_code">
+            {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+            {% include 'partials/form_fields.html' with form=phone_form %}
+            <button class="btn-primary auth-submit w-full" data-submit-button data-submitting-label="در حال ارسال...">دریافت کد تأیید</button>
+          </form>
+          <p class="mt-5 text-center text-xs leading-6 text-muted">ورود شما به معنای پذیرش شرایط الی بوک و قوانین حریم خصوصی می باشد.</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

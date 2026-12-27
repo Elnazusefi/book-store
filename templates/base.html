@@ -1,0 +1,42 @@
+{% load static %}
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block meta_description %}الی‌بوک؛ تجربه‌ای تازه برای کشف و خرید کتاب{% endblock %}">
+  <meta name="theme-color" content="#F5F1E8" data-theme-color>
+  <title>{% block title %}الی‌بوک{% endblock %}</title>
+  <script>
+    (() => {
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      let savedTheme = null;
+      try { savedTheme = window.localStorage.getItem("elibook-theme"); } catch (error) {}
+      const isDark = savedTheme === "dark" || (savedTheme !== "light" && systemDark);
+      document.documentElement.classList.toggle("dark", isDark);
+      document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+      document.querySelector("[data-theme-color]")?.setAttribute("content", isDark ? "#121816" : "#F5F1E8");
+    })();
+  </script>
+  {% block vendor_styles %}{% endblock %}
+  <link rel="stylesheet" href="{% static 'dist/styles.css' %}?v=20261227-order-grid">
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="min-h-dvh overflow-x-hidden" data-authenticated="{{ request.user.is_authenticated|yesno:'true,false' }}">
+  <a href="#main-content" class="sr-only z-[100] rounded-xl bg-brand px-4 py-3 text-white focus:not-sr-only focus:fixed focus:right-4 focus:top-4">رفتن به محتوای اصلی</a>
+  {% include 'partials/header.html' %}
+  <main id="main-content" class="min-h-[60vh]">
+    {% breadcrumbs %}
+    {% block content %}{% endblock %}
+  </main>
+  {% include 'partials/footer.html' %}
+  {% if request.user.is_authenticated %}{% include 'partials/logout_dialog.html' %}{% endif %}
+  <script src="{% static 'vendor/sweetalert2/sweetalert2.all.min.js' %}" defer></script>
+  <script src="{% static 'vendor/lucide/lucide.min.js' %}" defer></script>
+  {% block vendor_scripts %}{% endblock %}
+  <script src="{% static 'js/main.js' %}?v=20261227-order-dialog" defer></script>
+  {% if messages %}<script>document.addEventListener("DOMContentLoaded",()=>{ {% for message in messages %}showToast("{{ message|escapejs }}", "{% if message.tags == 'error' %}error{% elif message.tags == 'warning' %}warning{% elif message.tags == 'info' %}info{% else %}success{% endif %}");{% endfor %} });</script>{% endif %}
+  {% block scripts %}{% endblock %}
+</body>
+</html>
+

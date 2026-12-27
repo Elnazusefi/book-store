@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block title %}سبد خرید | الی‌بوک{% endblock %}
+{% block content %}
+<section class="container-site py-12" data-cart-page>
+  <div class="mb-8">
+    <p class="mb-2 font-bold text-accent">سبد شما</p>
+    <h1 class="text-4xl font-bold text-primary">سبد خرید</h1>
+  </div>
+  <p class="sr-only" aria-live="polite" aria-atomic="true" data-cart-status></p>
+
+  {% if cart.items.exists %}
+    <div class="grid gap-8 lg:grid-cols-[1fr_360px]">
+      <div class="space-y-4">
+        {% for item in cart.items.all %}
+          <article class="card flex gap-4 p-4">
+            <div class="h-32 w-24 shrink-0 overflow-hidden rounded-2xl bg-secondary/50">
+              {% if item.edition.cover_src %}
+                <img src="{{ item.edition.cover_src }}" alt="جلد {{ item.edition.work.title_fa|persian_digits }}" class="h-full w-full object-cover">
+              {% endif %}
+            </div>
+            <div class="flex min-w-0 flex-1 flex-col">
+              <h2 class="font-bold text-primary">{{ item.edition.work.title_fa|persian_digits }}</h2>
+              <p class="mt-1 text-sm text-muted">{{ item.edition.publisher.name|persian_digits }}</p>
+              <div class="mt-auto flex flex-wrap items-end justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <form action="{% url 'cart:update' item.id %}" method="post" class="flex items-center gap-2 transition-opacity" data-cart-quantity-form>
+                    {% csrf_token %}
+                    <label for="qty-{{ item.id }}" class="text-sm">تعداد</label>
+                    <input id="qty-{{ item.id }}" name="quantity" type="number" inputmode="numeric" min="1" max="{{ item.edition.stock }}" value="{{ item.quantity }}" data-current-quantity="{{ item.quantity }}" class="form-control w-20">
+                  </form>
+                  <form action="{% url 'cart:remove' item.id %}" method="post">
+                    {% csrf_token %}
+                    <button type="submit" class="inline-flex size-11 cursor-pointer items-center justify-center rounded-2xl text-error transition duration-200 hover:bg-error/10 focus-visible:ring-error" aria-label="حذف {{ item.edition.work.title_fa|persian_digits }} از سبد خرید" title="حذف از سبد خرید">
+                      <i data-lucide="trash-2" class="size-5" aria-hidden="true"></i>
+                    </button>
+                  </form>
+                </div>
+                <strong class="pb-2 text-end" data-cart-item-total>{{ item.total|floatformat:0|persian_digits }} تومان</strong>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      <aside class="card h-fit p-6 lg:sticky lg:top-44">
+        <h2 class="text-xl font-bold text-primary">خلاصه سفارش</h2>
+        <div class="mt-5 flex justify-between border-b border-border pb-5">
+          <span class="text-muted">جمع کالاها</span>
+          <strong data-cart-total>{{ cart.total|floatformat:0|persian_digits }} تومان</strong>
+        </div>
+        <p class="mt-4 text-xs leading-6 text-muted">هزینه ارسال در مرحله بعد محاسبه می‌شود. سفارش‌های بیش از یک میلیون تومان رایگان ارسال می‌شوند.</p>
+        <a href="{% url 'orders:checkout' %}" class="btn-primary mt-6 w-full">ادامه و ثبت سفارش</a>
+      </aside>
+    </div>
+  {% else %}
+    <div class="card py-20 text-center">
+      <h2 class="text-2xl font-bold text-primary">سبد خرید شما خالی است</h2>
+      <p class="mt-3 text-muted">وقت آن است کتاب بعدی‌تان را پیدا کنید.</p>
+      <a href="{% url 'catalog:list' %}" class="btn-primary mt-6">مشاهده کتاب‌ها</a>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

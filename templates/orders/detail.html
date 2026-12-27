@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}جزئیات خرید | الی‌بوک{% endblock %}
+{% block content %}
+<section class="container-site py-12">
+  <div class="mx-auto max-w-3xl">
+    <div class="card p-6 sm:p-8">
+      <div class="flex justify-end border-b border-border pb-6">
+        <span class="profile-order-status {% if order.status == 'paid' %}profile-order-status--paid{% elif order.status == 'processing' %}profile-order-status--processing{% elif order.status == 'shipped' %}profile-order-status--shipped{% elif order.status == 'delivered' %}profile-order-status--delivered{% elif order.status == 'cancelled' %}profile-order-status--cancelled{% else %}profile-order-status--pending{% endif %}" role="status">
+          {% if order.status == 'paid' %}
+          {% elif order.status == 'processing' %}<i data-lucide="package-search" aria-hidden="true"></i>
+          {% elif order.status == 'shipped' %}<i data-lucide="truck" aria-hidden="true"></i>
+          {% elif order.status == 'delivered' %}<i data-lucide="package-check" aria-hidden="true"></i>
+          {% elif order.status == 'cancelled' %}<i data-lucide="circle-x" aria-hidden="true"></i>
+          {% else %}<i data-lucide="clock-3" aria-hidden="true"></i>{% endif %}
+          {{ order.get_status_display }}
+        </span>
+      </div>
+
+      <div class="divide-y divide-border">
+        {% for item in order.items.all %}
+          <div class="flex justify-between gap-4 py-5">
+            <div>
+              <strong>{{ item.title|persian_digits }}</strong>
+              <p class="mt-1 text-sm text-muted">{{ item.publisher|persian_digits }} · تعداد {{ item.quantity|persian_digits }}</p>
+            </div>
+            <span>{{ item.total|floatformat:0|persian_digits }} تومان</span>
+          </div>
+        {% endfor %}
+      </div>
+
+      <div class="mt-5 flex justify-between rounded-2xl bg-secondary/35 p-5 text-lg font-bold">
+        <span>مبلغ نهایی</span>
+        <span>{{ order.total|floatformat:0|persian_digits }} تومان</span>
+      </div>
+      {% if order.status == 'pending' %}<a href="{% url 'payments:start' order.id %}" class="btn-primary mt-6 w-full">پرداخت سفارش</a>{% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}

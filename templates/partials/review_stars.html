@@ -1,0 +1,8 @@
+{% load persian_numbers %}
+<span class="inline-flex shrink-0 items-center gap-0.5" role="img" aria-label="امتیاز {{ rating|persian_digits }} از ۵">
+  <i data-lucide="star" fill="{% if rating >= 1 %}currentColor{% else %}none{% endif %}" class="size-4 {% if rating >= 1 %}text-accent{% else %}text-muted{% endif %}" aria-hidden="true"></i>
+  <i data-lucide="star" fill="{% if rating >= 2 %}currentColor{% else %}none{% endif %}" class="size-4 {% if rating >= 2 %}text-accent{% else %}text-muted{% endif %}" aria-hidden="true"></i>
+  <i data-lucide="star" fill="{% if rating >= 3 %}currentColor{% else %}none{% endif %}" class="size-4 {% if rating >= 3 %}text-accent{% else %}text-muted{% endif %}" aria-hidden="true"></i>
+  <i data-lucide="star" fill="{% if rating >= 4 %}currentColor{% else %}none{% endif %}" class="size-4 {% if rating >= 4 %}text-accent{% else %}text-muted{% endif %}" aria-hidden="true"></i>
+  <i data-lucide="star" fill="{% if rating >= 5 %}currentColor{% else %}none{% endif %}" class="size-4 {% if rating >= 5 %}text-accent{% else %}text-muted{% endif %}" aria-hidden="true"></i>
+</span>

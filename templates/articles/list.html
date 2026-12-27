@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}مجله الی‌بوک{% endblock %}
+
+{% block content %}
+  <section class="container-site py-10 sm:py-12" data-article-page>
+    <div class="mx-auto mb-10 max-w-3xl text-center">
+      <p class="mb-2 font-bold text-accent">مجله الی‌بوک</p>
+      <h1 class="text-3xl font-bold text-primary sm:text-4xl">برای عمیق‌تر خواندن</h1>
+      <p class="mt-4 leading-8 text-muted">راهنمای انتخاب، پرونده نویسندگان و یادداشت‌هایی درباره جهان کتاب.</p>
+    </div>
+
+    <form action="{% url 'articles:list' %}" method="get" role="search" class="relative mx-auto mb-10 max-w-2xl" data-article-search-form>
+      <label for="article-search" class="sr-only">جست‌وجوی مقاله</label>
+      <div class="relative">
+        <button
+          type="submit"
+          class="absolute start-1 top-1/2 grid size-10 -translate-y-1/2 place-items-center rounded-xl text-muted transition hover:bg-secondary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/20"
+          aria-label="جست‌وجوی مقاله"
+          data-article-submit
+        >
+          <i data-lucide="search" aria-hidden="true" class="size-5"></i>
+        </button>
+        <input
+          id="article-search"
+          name="q"
+          type="search"
+          value="{{ query }}"
+          autocomplete="off"
+          placeholder="عنوان یا موضوع مقاله را بنویسید..."
+          aria-controls="article-results"
+          class="min-h-12 w-full rounded-2xl border border-border bg-surface py-3 pe-14 ps-12 text-base text-primary shadow-sm transition placeholder:text-muted focus:border-primary focus:ring-2 focus:ring-primary/15"
+        >
+        <span class="absolute end-4 top-1/2 hidden size-5 -translate-y-1/2 items-center justify-center" data-article-loading aria-hidden="true">
+          <span class="size-4 animate-spin rounded-full border-2 border-border border-t-primary"></span>
+        </span>
+      </div>
+    </form>
+
+    <p class="sr-only" role="status" aria-live="polite" data-article-status></p>
+    <div id="article-results" tabindex="-1" data-article-results>
+      {% include 'articles/partials/results.html' %}
+    </div>
+  </section>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{% static 'js/articles.js' %}?v=20261129-stable-ajax-v5" defer></script>
+{% endblock %}

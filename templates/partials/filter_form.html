@@ -1,0 +1,6 @@
+<form method="get" class="card mb-8 grid gap-4 p-4 md:grid-cols-[1fr_auto_auto] md:items-end">
+  <div><label for="list-search" class="mb-2 block text-sm font-bold">جست‌وجو</label><input id="list-search" name="q" value="{{ query }}" class="form-control" placeholder="نام کتاب، نویسنده یا ناشر"></div>
+  {% if categories %}<div><label for="category-filter" class="mb-2 block text-sm font-bold">دسته‌بندی</label><select id="category-filter" name="category" class="form-control min-w-44"><option value="">همه دسته‌ها</option>{% for category in categories %}<option value="{{ category.slug }}" {% if request.GET.category == category.slug %}selected{% endif %}>{{ category.name|persian_digits }}</option>{% endfor %}</select></div>{% endif %}
+  <div><label for="sort-filter" class="mb-2 block text-sm font-bold">مرتب‌سازی</label><div class="flex gap-2"><select id="sort-filter" name="sort" class="form-control min-w-40"><option value="newest" {% if sort == 'newest' %}selected{% endif %}>جدیدترین</option><option value="bestselling" {% if sort == 'bestselling' %}selected{% endif %}>پرفروش‌ترین</option><option value="popular" {% if sort == 'popular' %}selected{% endif %}>محبوب‌ترین</option><option value="price_low" {% if sort == 'price_low' %}selected{% endif %}>کمترین قیمت</option></select><button class="btn-primary">اعمال</button></div></div>
+</form>
+

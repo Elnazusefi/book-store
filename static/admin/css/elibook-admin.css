@@ -1,0 +1,119 @@
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../../fonts/vazirmatn-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../../fonts/vazirmatn-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+html,
+body {
+  direction: rtl;
+  text-align: right;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:link, a:visited, button, .button, input, select, textarea, summary, .object-tools a {
+    transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+  }
+  .main > #nav-sidebar {
+    transition: margin-inline-start 280ms ease, visibility 280ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Keep Django's default admin layout, with its navigation starting on the right. */
+.main {
+  direction: rtl;
+}
+
+#nav-sidebar {
+  border-right: 0;
+  border-left: 1px solid var(--hairline-color);
+}
+
+#nav-filter,
+.module caption,
+.module h2,
+th,
+td,
+.form-row,
+.submit-row {
+  text-align: right;
+}
+
+/* Keep the add button on the left without letting it cover long Persian titles. */
+.change-list #content > h1,
+.change-form #content > h1 {
+  min-height: 28px;
+  padding-inline-end: 12rem;
+}
+
+.change-list #content-main .object-tools,
+.change-form #content-main .object-tools {
+  float: left;
+  margin: -48px 0 0;
+}
+
+input,
+textarea,
+select {
+  direction: rtl;
+  text-align: right;
+}
+
+input[type="email"],
+input[type="url"],
+input[type="number"],
+.vDateField,
+.vTimeField {
+  direction: ltr;
+  text-align: right;
+}
+
+@media (max-width: 767px) {
+  #nav-sidebar {
+    border-left: 0;
+  }
+
+  .change-list #content > h1,
+  .change-form #content > h1 {
+    min-height: 0;
+    padding-inline-end: 0;
+  }
+
+  .change-list #content-main .object-tools,
+  .change-form #content-main .object-tools {
+    display: flex;
+    float: none;
+    margin: 0 0 15px;
+  }
+
+  .change-list #content-main .object-tools li,
+  .change-list #content-main .object-tools a,
+  .change-form #content-main .object-tools li,
+  .change-form #content-main .object-tools a {
+    width: 100%;
+    text-align: center;
+  }
+}

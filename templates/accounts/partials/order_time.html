@@ -1,0 +1,7 @@
+{% load i18n %}
+{% language "fa" %}
+  <time datetime="{{ order.created_at|date:'c' }}" class="order-time">
+    <span>{{ order.created_at|date:'l' }} {{ order.created_at|jalali_date }}</span>
+    <span>ساعت {{ order.created_at|time:'H:i'|persian_digits }}</span>
+  </time>
+{% endlanguage %}

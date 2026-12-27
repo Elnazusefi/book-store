@@ -1,0 +1,6 @@
+<div class="relative mx-auto aspect-[3/4] w-full max-w-56 overflow-hidden rounded-2xl bg-secondary/40">
+  {% if edition.cover_src %}
+    <img data-book-cover src="{{ edition.cover_src }}" alt="جلد کتاب {{ edition.work.title_fa|persian_digits }}" width="360" height="480" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105">
+  {% endif %}
+  <div class="book-cover-fallback p-2 text-sm font-bold"><span class="line-clamp-3">{{ edition.work.title_fa|persian_digits }}</span></div>
+</div>

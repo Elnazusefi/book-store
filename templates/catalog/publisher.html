@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}{{ publisher.name|persian_digits }} | الی‌بوک{% endblock %}
+{% block content %}
+<section class="container-site py-12">
+  <div class="mb-10 flex items-center gap-5">
+    <div class="grid size-20 shrink-0 place-items-center text-3xl font-bold text-primary">
+      {% if publisher.featured_logo %}
+        <img src="{% static publisher.featured_logo %}" alt="نشان {{ publisher.name|persian_digits }}" width="80" height="80" class="h-full w-full object-contain">
+      {% elif publisher.logo_url %}
+        <img src="{{ publisher.logo_url }}" alt="نشان {{ publisher.name|persian_digits }}" width="80" height="80" class="h-full w-full object-contain">
+      {% else %}
+        {{ publisher.name|persian_digits|slice:':1' }}
+      {% endif %}
+    </div>
+    <div>
+      <p class="mb-1 text-sm font-bold text-accent">کتاب‌های ناشر</p>
+      <h1 class="text-4xl font-bold text-primary">{{ publisher.name|persian_digits }}</h1>
+    </div>
+  </div>
+  {% include 'partials/filter_form.html' %}
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 md:gap-5 lg:grid-cols-4 xl:grid-cols-5" role="list">
+    {% for edition in page_obj %}
+      <div role="listitem">
+        {% include 'partials/catalog_book_card.html' with link_to_edition=True %}
+      </div>
+    {% empty %}
+      <p class="card col-span-full p-10 text-center text-muted">کتابی با این مشخصات پیدا نشد.</p>
+    {% endfor %}
+  </div>
+  {% include 'partials/pagination.html' %}
+</section>
+{% endblock %}
+

@@ -1,0 +1,68 @@
+{% if form.non_field_errors %}<div class="form-error mb-4 rounded-2xl border border-error/20 bg-error/10 p-4 text-sm leading-6 text-error" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+{% for field in form %}
+  {% if field.name == 'birth_date' and field.is_hidden %}
+    {{ field }}
+    <div data-field-container>
+      <label for="id_birth_date_jalali" class="mb-2 block text-sm font-bold text-ink">{{ field.label }}:</label>
+      <div class="profile-birth-date-control">
+        <input
+          id="id_birth_date_jalali"
+          type="text"
+          class="form-control profile-birth-date-input"
+          value="{{ field.value|jalali_numeric }}"
+          placeholder="برای انتخاب تاریخ کلیک کنید"
+          inputmode="none"
+          autocomplete="bday"
+          readonly
+          data-birth-date-picker
+          data-jdp
+          data-jdp-target-value-input="#{{ field.id_for_label }}"
+          data-jdp-target-value-type="gregorian"
+          {% if field.errors %}aria-describedby="id_birth_date_error"{% endif %}
+          {% if field.errors %}aria-invalid="true"{% endif %}
+        >
+        <i data-lucide="calendar-days" class="profile-birth-date-icon" aria-hidden="true"></i>
+      </div>
+      {% for error in field.errors %}<p id="id_birth_date_error" class="form-error mt-1.5 text-sm leading-6 text-error" role="alert">{{ error|persian_digits }}</p>{% endfor %}
+    </div>
+  {% elif field.name == 'is_default' %}
+  <div class="address-default-field" data-field-container>
+    <label for="{{ field.id_for_label }}" class="address-default-label">
+      {{ field }}
+      <span class="address-default-track" aria-hidden="true"><span class="address-default-thumb"></span></span>
+      <span>انتخاب به عنوان آدرس اصلی</span>
+    </label>
+    {% for error in field.errors %}<p id="{{ field.id_for_label }}_error" class="form-error mt-1.5 text-sm leading-6 text-error" role="alert">{{ error|persian_digits }}</p>{% endfor %}
+  </div>
+  {% elif field.name == 'avatar' %}
+  <div data-field-container>
+    <span class="mb-2 block text-sm font-bold text-ink">{{ field.label }}:</span>
+    <div class="profile-avatar-control">
+      <input type="file" name="{{ field.html_name }}" id="{{ field.id_for_label }}" accept="image/*" class="profile-avatar-input" data-avatar-input{% if field.errors %} aria-invalid="true" aria-describedby="{{ field.id_for_label }}_error"{% endif %}>
+      <label for="{{ field.id_for_label }}" class="profile-avatar-button"><i data-lucide="image-up" class="size-4" aria-hidden="true"></i><span>انتخاب تصویر</span></label>
+      <span class="profile-avatar-filename" data-avatar-filename data-default-text="{% if field.value %}تصویر فعلی حفظ می‌شود{% else %}فایلی انتخاب نشده{% endif %}">{% if field.value %}تصویر فعلی حفظ می‌شود{% else %}فایلی انتخاب نشده{% endif %}</span>
+    </div>
+    {% if field.help_text %}<p class="mt-1.5 text-xs leading-5 text-muted">{{ field.help_text|persian_digits|safe }}</p>{% endif %}
+    {% for error in field.errors %}<p id="{{ field.id_for_label }}_error" class="form-error mt-1.5 text-sm leading-6 text-error" role="alert">{{ error|persian_digits }}</p>{% endfor %}
+  </div>
+  {% else %}
+  <div{% if field.name == 'address' or field.name == 'notes' %} class="lg:col-span-2"{% endif %} data-field-container>
+    <label for="{{ field.id_for_label }}" class="mb-2 block text-sm font-bold text-ink">{{ field.label }}:{% if field.field.required %}<span class="text-error" aria-hidden="true"> *</span>{% endif %}</label>
+    {% if field.field.widget.input_type == 'password' %}
+      <div class="relative" data-password-field>
+        {{ field }}
+        <button type="button" class="password-toggle" aria-label="نمایش رمز عبور" aria-pressed="false" data-password-toggle>
+          <i data-lucide="eye-off" class="size-5" aria-hidden="true" data-eye-closed></i>
+          <i data-lucide="eye" class="size-5" aria-hidden="true" data-eye-open></i>
+        </button>
+      </div>
+    {% else %}
+      {{ field }}
+    {% endif %}
+    {% if field.help_text %}<p class="mt-1.5 text-xs leading-5 text-muted">{{ field.help_text|persian_digits|safe }}</p>{% endif %}
+    {% if field.errors %}<p class="form-error mt-1.5 text-sm leading-6 text-error" role="alert" data-server-error>{{ field.errors.0|persian_digits }}</p>{% endif %}
+    <p class="form-error mt-1.5 hidden text-sm leading-6 text-error" role="alert" aria-live="polite" data-client-error></p>
+  </div>
+  {% endif %}
+{% endfor %}
+

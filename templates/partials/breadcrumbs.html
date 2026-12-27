@@ -1,0 +1,25 @@
+{% if items %}
+  <div class="container-site pt-6 sm:pt-8">
+    <nav aria-label="مسیر صفحه" class="breadcrumbs" data-breadcrumbs>
+      <ol class="breadcrumbs__list">
+        {% for item in items %}
+          {% if not forloop.first %}
+            <li aria-hidden="true" class="breadcrumbs__separator">
+              <i data-lucide="chevron-left" class="size-4"></i>
+            </li>
+          {% endif %}
+          <li class="{% if forloop.last %}min-w-0{% else %}shrink-0{% endif %}"{% if forloop.last %} aria-current="page"{% endif %}>
+            {% if item.url %}
+              <a href="{{ item.url }}" class="breadcrumbs__link">
+                {% if item.icon %}<i data-lucide="{{ item.icon }}" aria-hidden="true" class="size-4"></i>{% endif %}
+                <span>{{ item.label|persian_digits }}</span>
+              </a>
+            {% else %}
+              <span class="breadcrumbs__current" title="{{ item.label|striptags }}">{{ item.label|truncatechars:70|persian_digits }}</span>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </nav>
+  </div>
+{% endif %}

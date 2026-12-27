@@ -1,0 +1,26 @@
+<dialog
+  class="logout-dialog"
+  aria-labelledby="logout-dialog-title"
+  aria-describedby="logout-dialog-description"
+  data-logout-dialog
+>
+  <div class="logout-dialog__panel">
+    <button type="button" class="logout-dialog__close" aria-label="بستن پنجره خروج" data-logout-cancel>
+      <i data-lucide="x" aria-hidden="true" class="size-5"></i>
+    </button>
+
+    <div class="logout-dialog__icon" aria-hidden="true">
+      <i data-lucide="log-out" class="size-7"></i>
+    </div>
+    <h2 id="logout-dialog-title" class="mt-5 text-xl font-bold text-primary sm:text-2xl">خروج از حساب</h2>
+    <p id="logout-dialog-description" class="mt-3 leading-8 text-muted">برای خروج از حسابت اطمینان داری؟</p>
+
+    <div class="mt-7 grid gap-3 sm:grid-cols-2">
+      <button type="button" class="btn-secondary w-full cursor-pointer" data-logout-cancel>انصراف</button>
+      <button type="button" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-error px-5 py-2.5 text-sm font-bold text-white transition duration-200 hover:bg-error/90 disabled:cursor-default disabled:opacity-50" data-logout-confirm>
+        <i data-lucide="log-out" aria-hidden="true" class="size-4"></i>
+        <span data-logout-confirm-label>بله، خارج می‌شوم</span>
+      </button>
+    </div>
+  </div>
+</dialog>

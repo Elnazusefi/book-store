@@ -1,0 +1,113 @@
+<dialog id="order-dialog-{{ order.id }}" class="order-dialog" aria-labelledby="order-dialog-title-{{ order.id }}">
+  <header class="sticky top-0 z-10 flex items-center justify-between border-b border-border bg-surface py-2 ps-4 pe-2 sm:py-3 sm:ps-6 sm:pe-3">
+    <h3 id="order-dialog-title-{{ order.id }}" class="text-lg font-bold">جزئیات سفارش</h3>
+    <form method="dialog">
+      <button type="submit" class="grid size-11 place-items-center rounded-full hover:bg-secondary/60" aria-label="بستن جزئیات سفارش">
+        <i data-lucide="x" class="size-5" aria-hidden="true"></i>
+      </button>
+    </form>
+  </header>
+
+  <div class="space-y-6 p-4 sm:px-6 sm:py-5">
+    <dl class="space-y-3 sm:text-base">
+      <div class="order-dialog__row">
+        <dt>شماره سفارش</dt>
+        <dd dir="ltr">#{{ order.number|persian_digits }}</dd>
+      </div>
+      <div class="order-dialog__row">
+        <dt>تاریخ</dt>
+        <dd>{% include 'accounts/partials/order_time.html' %}</dd>
+      </div>
+      <div class="order-dialog__row">
+        <dt>وضعیت</dt>
+        <dd class="flex flex-wrap justify-end gap-1.5">
+          {% include 'accounts/partials/order_status.html' %}
+          {% if order.tracking_url %}
+            <a href="{{ order.tracking_url }}" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-sky-700 px-3 text-xs font-bold text-white hover:bg-sky-800">
+              <i data-lucide="external-link" class="size-4" aria-hidden="true"></i>پیگیری
+            </a>
+          {% endif %}
+        </dd>
+      </div>
+      <div class="order-dialog__row">
+        <dt>جمع کل</dt>
+        <dd class="order-dialog__amount">{{ order.total|persian_price }} تومان</dd>
+      </div>
+      <div class="order-dialog__row">
+        <dt>وضعیت پرداخت</dt>
+        <dd>
+          {% if payment or order.is_paid %}
+            <span class="font-bold text-success">پرداخت شده</span>
+          {% else %}
+            <span class="text-error">پرداخت نشده</span>
+          {% endif %}
+        </dd>
+      </div>
+    </dl>
+
+    <ul class="space-y-3 sm:px-6" aria-label="کتاب‌های سفارش">
+      {% for item in order.items.all %}
+        <li class="order-dialog__box grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 gap-y-1 sm:grid-cols-[auto_minmax(0,1fr)_auto]">
+          <span class="row-span-2 h-20 w-14 overflow-hidden rounded-md bg-white sm:row-span-1" aria-hidden="true">
+            {% if item.edition.cover_src %}
+              <img data-book-cover src="{{ item.edition.cover_src }}" alt="" width="56" height="80" class="h-full w-full object-contain" loading="lazy">
+            {% endif %}
+            <span class="book-cover-fallback p-1">{{ item.title|persian_digits|slice:':1' }}</span>
+          </span>
+          <a class="font-bold leading-6 text-sky-700 hover:underline dark:text-sky-300" href="{{ item.edition.work.get_absolute_url }}#edition-{{ item.edition.book_code }}">{{ item.title|persian_digits }}</a>
+          <div class="flex flex-wrap justify-between gap-x-2 text-xs sm:flex-col sm:gap-y-2 sm:text-sm">
+            <span>{{ item.quantity|persian_digits }} عدد</span>
+            <strong class="order-dialog__amount">{{ item.total|persian_price }} تومان</strong>
+          </div>
+        </li>
+      {% empty %}
+        <li class="text-muted">کتابی برای این سفارش ثبت نشده است.</li>
+      {% endfor %}
+    </ul>
+
+    <div class="grid gap-4 sm:grid-cols-2">
+      <section>
+        <h4 class="mb-2 font-bold">تحویل‌گیرنده</h4>
+        <div class="order-dialog__box space-y-2">
+          <div class="flex flex-wrap justify-between gap-2 font-bold">
+            <span class="flex items-center gap-1.5"><i data-lucide="user-round" class="size-4 shrink-0 text-violet-600 dark:text-violet-300" aria-hidden="true"></i>{{ order.recipient_name|persian_digits }}</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="smartphone" class="size-4 text-violet-600 dark:text-violet-300" aria-hidden="true"></i><bdi dir="ltr">{{ order.phone|persian_digits }}</bdi></span>
+          </div>
+          <p class="leading-6 text-ink/80">{{ order.province|persian_digits }}{% if order.city != order.province %}، {{ order.city|persian_digits }}{% endif %}، {{ order.address|persian_digits }}</p>
+          <dl class="space-y-2">
+            <div><dt>کد پستی</dt><dd dir="ltr">{{ order.postal_code|persian_digits }}</dd></div>
+            <div><dt>روش ارسال</dt><dd class="order-dialog__amount">{{ order.shipping_method|default:'ثبت نشده' }}</dd></div>
+            {% if order.tracking_code %}
+              <div><dt>کد رهگیری مرسوله</dt><dd><bdi dir="ltr">{{ order.tracking_code|persian_digits }}</bdi></dd></div>
+            {% endif %}
+          </dl>
+        </div>
+      </section>
+
+      <section>
+        <h4 class="mb-2 font-bold">مشخصات پرداخت</h4>
+        <dl class="order-dialog__box space-y-1.5">
+          {% if payment %}
+            <div>
+              <dt>{{ payment.method_label }}</dt>
+              <dd>{% if payment.card_last_four %}<bdi dir="ltr" aria-label="چهار رقم آخر کارت {{ payment.card_last_four|persian_digits }}">**** {{ payment.card_last_four|persian_digits }}</bdi>{% else %}آنلاین{% endif %}</dd>
+            </div>
+            {% if payment.ref_id %}
+              <div><dt>شماره پیگیری پرداخت</dt><dd dir="ltr">{{ payment.ref_id|persian_digits }}</dd></div>
+            {% endif %}
+          {% endif %}
+          <div><dt>جمع کالاها</dt><dd>{{ order.subtotal|persian_price }} تومان</dd></div>
+          <div><dt>هزینه ارسال</dt><dd>{% if order.shipping_cost %}{{ order.shipping_cost|persian_price }} تومان{% else %}رایگان{% endif %}</dd></div>
+          <div><dt>مبلغ کل</dt><dd>{{ order.total|persian_price }} تومان</dd></div>
+          <div class="border-t border-border pt-2">
+            <dt>پرداخت شده</dt>
+            <dd class="order-dialog__amount">{% if payment %}{{ payment.amount|persian_price }}{% elif order.is_paid %}{{ order.total|persian_price }}{% else %}۰{% endif %} تومان</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+    {% if order.status == 'pending' and not payment and not order.is_paid %}
+      <a href="{% url 'payments:start' order.id %}" class="btn-primary w-full">تکمیل پرداخت</a>
+    {% endif %}
+  </div>
+</dialog>

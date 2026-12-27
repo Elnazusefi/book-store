@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}الی‌بوک | فروشگاه آنلاین کتاب{% endblock %}
+{% block vendor_styles %}
+  {% if publishers %}<link rel="stylesheet" href="{% static 'vendor/swiper/swiper-bundle.min.css' %}">{% endif %}
+{% endblock %}
+{% block vendor_scripts %}
+  {% if publishers %}
+    <script defer src="{% static 'vendor/swiper/swiper-bundle.min.js' %}"></script>
+    <script defer src="{% static 'js/publisher-slider.js' %}?v=20261220-nav"></script>
+  {% endif %}
+{% endblock %}
+{% block content %}
+{% include 'core/book_spotlight.html' %}
+
+<section id="categories" class="container-site py-2 sm:py-5">
+  <div class="mb-2 flex items-center justify-between gap-2 sm:mb-4">
+    <h2 class="section-title text-lg sm:text-3xl">دسته‌بندی‌های محبوب</h2>
+    <a href="{% url 'catalog:list' %}" class="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-xl text-xs font-bold text-primary hover:bg-secondary/40 sm:px-3 sm:text-sm">مشاهده همه<i data-lucide="arrow-left" class="size-4" aria-hidden="true"></i></a>
+  </div>
+  <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+    {% for category in categories %}
+      <a href="{{ category.get_absolute_url }}" class="category-card">
+        <i data-lucide="{{ category.icon|default:'book-open' }}" class="size-5 shrink-0" aria-hidden="true"></i>
+        <span>{{ category.name|persian_digits }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% include 'core/book_collection_section.html' with title='جدیدترین کتاب‌ها' editions=new_editions sort='newest' section_id='new-books' %}
+
+{% if featured_article %}{% include 'core/article_feature_card.html' with article=featured_article image_static='images/iranian-bookstore-editorial.webp' image_width=1800 label='از مجله الی‌بوک' %}{% endif %}
+
+{% include 'core/book_collection_section.html' with title='پرفروش‌ترین کتاب‌ها' editions=best_editions sort='bestselling' section_id='best-books' %}
+
+{% if recommended_editions %}
+  {% include 'core/book_collection_section.html' with title='پیشنهاد ویژه الی‌بوک' editions=recommended_editions section_id='recommended-books' %}
+{% endif %}
+
+{% if classic_article %}{% include 'core/article_feature_card.html' with article=classic_article image_static='images/classic-literature-editorial.webp' image_width=1920 label='از مجله الی‌بوک' %}{% endif %}
+
+{% if publishers %}
+  {% include 'core/publisher_collection_section.html' with title='ناشران منتخب' section_id='featured-publishers' publishers=publishers only %}
+{% endif %}
+{% endblock %}

@@ -1,0 +1,16 @@
+<p class="sr-only" data-catalog-count>{{ page_obj.paginator.count|persian_digits }} کتاب پیدا شد.</p>
+
+<div class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 md:gap-5 xl:grid-cols-4" role="list">
+  {% for edition in page_obj %}
+    <div role="listitem">
+      {% include 'partials/catalog_book_card.html' %}
+    </div>
+  {% empty %}
+    <div class="card col-span-full py-16 text-center" role="status">
+      <h2 class="text-xl font-bold text-primary">کتابی پیدا نشد</h2>
+      <p class="mt-2 text-muted">عبارت جست‌وجو یا فیلترها را تغییر دهید.</p>
+    </div>
+  {% endfor %}
+</div>
+
+{% include 'partials/pagination.html' %}

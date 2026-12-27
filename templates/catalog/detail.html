@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+{% load persian_numbers %}
+{% block title %}{{ work.title_fa|persian_digits }} | الی‌بوک{% endblock %}
+{% block meta_description %}خرید و مقایسه نسخه‌های کتاب {{ work.title_fa|persian_digits }} اثر {{ work.author.name|persian_digits }}{% endblock %}
+{% block content %}
+<header class="container-site pb-5 pt-4 sm:pb-8 sm:pt-7">
+  <h1 class="text-2xl font-bold leading-relaxed text-primary sm:text-3xl">{{ work.title_fa|persian_digits }}</h1>
+  <div class="mt-1 flex flex-wrap items-center gap-x-3 text-sm text-muted">
+    <span>{{ work.author.name|persian_digits }}</span>
+    <a href="#reviews" class="inline-flex min-h-11 items-center hover:text-primary">
+      <strong class="me-1 tabular-nums text-primary">{{ reviews|length|persian_digits }}</strong> نظر درباره این کتاب
+    </a>
+  </div>
+  <p class="max-w-3xl text-sm leading-7 text-ink sm:text-base sm:leading-8">
+    {{ work.summary|default:work.description|truncatechars:240|persian_digits }}
+    <a href="#about-book" class="inline-block font-bold text-primary underline underline-offset-4">معرفی کامل</a>
+  </p>
+</header>
+
+<section id="editions" class="scroll-mt-40 pb-10 sm:pb-16">
+  <div class="container-site">
+    <div class="flex flex-wrap items-center gap-2 border-t border-border pt-5 sm:gap-3 sm:pt-8">
+      <h2 class="section-title text-lg sm:text-2xl">چاپ‌ها و ترجمه‌های موجود</h2>
+      <span class="rounded-full bg-secondary/55 px-3 py-1.5 text-xs font-bold text-primary"><strong class="tabular-nums">{{ editions|length|persian_digits }}</strong> نسخه</span>
+    </div>
+    <div class="mt-4 space-y-5 sm:mt-6">
+      {% for edition in editions %}
+      <article id="edition-{{ edition.book_code }}" class="edition-card scroll-mt-44{% if primary_edition and edition.id == primary_edition.id %} is-featured{% endif %}">
+        <div class="edition-product-card">
+          {% if primary_edition and edition.id == primary_edition.id %}<div class="edition-card-label">پیشنهاد الی‌بوک</div>{% endif %}
+          <div class="edition-main">
+            <div class="edition-cover-wrap">
+              <div class="edition-cover">
+                {% if edition.cover_src %}
+                  <img data-book-cover src="{{ edition.cover_src }}" alt="جلد نسخه نشر {{ edition.publisher.name|persian_digits }} از {{ work.title_fa|persian_digits }}" width="240" height="320" loading="lazy" class="h-full w-full object-cover">
+                {% endif %}
+                <div class="book-cover-fallback p-1 text-xs sm:p-3">
+                  <strong class="line-clamp-3">{{ work.title_fa|persian_digits }}</strong>
+                  <span class="mt-2 hidden text-white/80 sm:block">{{ edition.publisher.name|persian_digits }}</span>
+                </div>
+              </div>
+            </div>
+            <div class="min-w-0 self-center">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex min-w-0 flex-wrap items-center gap-2"><h3 class="text-base font-bold leading-7 text-primary sm:text-2xl">{{ work.title_fa|persian_digits }}</h3>{% if edition.is_available and edition.discount_percent %}<span class="rounded-full bg-error/10 px-2.5 py-1 text-xs font-bold text-error">{{ edition.discount_percent|persian_digits }}٪ تخفیف</span>{% endif %}</div>
+                <form action="{% url 'wishlist:toggle' edition.id %}" method="post" class="shrink-0" data-wishlist-form data-edition-id="{{ edition.id }}" data-login-url="{% url 'accounts:login' %}?next={{ request.path|urlencode }}">
+                  {% csrf_token %}<input type="hidden" name="next" value="{{ request.path }}#edition-{{ edition.book_code }}">
+                  <button type="submit" class="inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-error transition hover:bg-error/10 focus-visible:ring-error" data-wishlist-button aria-pressed="{{ edition.is_wishlisted|yesno:'true,false' }}" aria-label="{% if edition.is_wishlisted %}حذف این نسخه از قفسه{% else %}افزودن این نسخه به قفسه{% endif %}">
+                    <i data-lucide="heart" fill="{% if edition.is_wishlisted %}currentColor{% else %}none{% endif %}" class="size-6" data-wishlist-icon aria-hidden="true"></i>
+                  </button>
+                </form>
+              </div>
+              {% if work.title_en %}<p class="mt-1 text-right text-sm text-muted" dir="ltr">{{ work.title_en|persian_digits }}</p>{% endif %}
+              <div class="mt-2 space-y-1 text-xs leading-6 sm:mt-5 sm:space-y-3 sm:text-base"><p><span class="text-muted">نویسنده:</span> <strong class="font-bold text-ink">{{ work.author.name|persian_digits }}</strong></p><p><span class="text-muted">مترجم:</span> <strong class="font-bold text-ink">{% for translator in edition.translators.all %}{{ translator.name|persian_digits }}{% if not forloop.last %}، {% endif %}{% empty %}بدون مترجم{% endfor %}</strong></p><p><span class="text-muted">انتشارات:</span> <a href="{{ edition.publisher.get_absolute_url }}" class="font-bold text-primary transition hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">{{ edition.publisher.name|persian_digits }}</a></p></div>
+            </div>
+          </div>
+          <div class="edition-purchase">
+            <p class="flex items-center gap-2 text-sm {% if edition.is_available %}text-success{% else %}text-error{% endif %}"><span class="size-2 rounded-full bg-current" aria-hidden="true"></span>{% if edition.is_available %}موجود در انبار{% else %}ناموجود{% endif %}</p>
+            <div class="mt-1 sm:mt-3 sm:min-h-14">{% if edition.is_available and edition.sale_price %}<del class="block text-sm tabular-nums text-muted">{{ edition.price|floatformat:0|persian_digits }} تومان</del>{% endif %}<strong class="text-xl tabular-nums text-primary">{{ edition.current_price|floatformat:0|persian_digits }}</strong> <span class="text-sm text-muted">تومان</span></div>
+            <div class="edition-actions">
+              <button type="button" class="edition-details-trigger" data-edition-details-open="edition-details-{{ edition.id }}" aria-haspopup="dialog" aria-controls="edition-details-{{ edition.id }}">
+                جزئیات
+                <i data-lucide="chevron-down" class="size-5" aria-hidden="true"></i>
+              </button>
+              <form action="{% url 'cart:add' edition.id %}" method="post" class="min-w-0 flex-1">{% csrf_token %}<input type="hidden" name="next" value="{{ request.path }}#edition-{{ edition.book_code }}"><button class="btn-primary w-full" {% if not edition.is_available %}disabled{% endif %}><i data-lucide="shopping-cart" class="size-5" aria-hidden="true"></i>{% if edition.is_available %}افزودن به سبد{% else %}ناموجود{% endif %}</button></form>
+            </div>
+          </div>
+        </div>
+        <aside class="edition-meta-card" aria-label="مشخصات نسخه نشر {{ edition.publisher.name|persian_digits }}">
+          <h4 class="edition-meta-title">مشخصات این نسخه</h4>
+          <dl class="edition-specs"><div><dt>کد کتاب</dt><dd>{{ edition.book_code|persian_digits }}</dd></div><div><dt>شابک</dt><dd class="break-all" dir="ltr">{{ edition.isbn|persian_digits }}</dd></div><div><dt>قطع</dt><dd>{{ edition.size|persian_digits }}</dd></div><div><dt>نوع جلد</dt><dd>{{ edition.get_cover_type_display|persian_digits }}</dd></div><div><dt>تعداد صفحه</dt><dd>{{ edition.pages|persian_digits }} صفحه</dd></div><div><dt>سال انتشار</dt><dd>{{ edition.publish_year_sh|persian_digits }}</dd></div><div><dt>نوبت چاپ</dt><dd>{{ edition.print_series|persian_digits }}</dd></div></dl>
+        </aside>
+        <dialog id="edition-details-{{ edition.id }}" class="edition-details-dialog" aria-labelledby="edition-details-title-{{ edition.id }}" data-edition-details-dialog>
+          <div class="edition-details-sheet">
+            <header class="edition-details-header">
+              <h4 id="edition-details-title-{{ edition.id }}" class="text-lg font-bold text-primary">جزئیات</h4>
+              <button type="button" class="edition-details-close" data-edition-details-close aria-label="بستن جزئیات">
+                <i data-lucide="x" class="size-6" aria-hidden="true"></i>
+              </button>
+            </header>
+            <div class="edition-details-body">
+              <div class="border-b border-border pb-5">
+                <h5 class="text-xl font-bold leading-8 text-primary">{{ work.title_fa|persian_digits }}</h5>
+                {% if work.title_en %}<p class="mt-0.5 text-sm text-muted" dir="ltr">{{ work.title_en|persian_digits }}</p>{% endif %}
+                <dl class="mt-4 space-y-2 text-sm leading-7">
+                  <div class="flex gap-2"><dt class="text-muted">نویسنده:</dt><dd class="font-bold text-ink">{{ work.author.name|persian_digits }}</dd></div>
+                  <div class="flex gap-2"><dt class="text-muted">مترجم:</dt><dd class="font-bold text-ink">{% for translator in edition.translators.all %}{{ translator.name|persian_digits }}{% if not forloop.last %}، {% endif %}{% empty %}بدون مترجم{% endfor %}</dd></div>
+                  <div class="flex gap-2"><dt class="text-muted">انتشارات:</dt><dd><a href="{{ edition.publisher.get_absolute_url }}" class="font-bold text-primary transition hover:text-accent focus-visible:ring-primary">{{ edition.publisher.name|persian_digits }}</a></dd></div>
+                </dl>
+              </div>
+              <dl class="edition-specs edition-specs-sheet"><div><dt>کد کتاب</dt><dd>{{ edition.book_code|persian_digits }}</dd></div><div><dt>شابک</dt><dd class="break-all" dir="ltr">{{ edition.isbn|persian_digits }}</dd></div><div><dt>قطع</dt><dd>{{ edition.size|persian_digits }}</dd></div><div><dt>نوع جلد</dt><dd>{{ edition.get_cover_type_display|persian_digits }}</dd></div><div><dt>تعداد صفحه</dt><dd>{{ edition.pages|persian_digits }} صفحه</dd></div><div><dt>سال انتشار</dt><dd>{{ edition.publish_year_sh|persian_digits }}</dd></div><div><dt>نوبت چاپ</dt><dd>{{ edition.print_series|persian_digits }}</dd></div></dl>
+            </div>
+          </div>
+        </dialog>
+      </article>
+      {% empty %}<div class="card p-8 text-center text-muted">در حال حاضر نسخه فعالی برای این عنوان نداریم.</div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="about-book" class="scroll-mt-40 border-y border-border bg-surface py-12 sm:py-16">
+  <div class="container-site grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-16">
+    <div><p class="text-sm font-bold text-accent">قصه پیش از خواندن</p><h2 class="section-title mt-2">معرفی کتاب {{ work.title_fa|persian_digits }}</h2><div class="prose prose-stone mt-6 max-w-3xl text-ink prose-p:leading-9">{{ work.description|persian_digits|linebreaks }}</div></div>
+    <aside class="rounded-3xl bg-secondary/40 p-6" aria-label="اطلاعات کتاب"><h3 class="font-bold text-primary">در یک نگاه</h3><dl class="mt-5 space-y-4 text-sm"><div class="flex items-start justify-between gap-4 border-b border-primary/10 pb-4"><dt class="text-muted">نویسنده</dt><dd class="text-left font-bold text-ink">{{ work.author.name|persian_digits }}</dd></div><div class="flex items-start justify-between gap-4 border-b border-primary/10 pb-4"><dt class="text-muted">دسته‌بندی</dt><dd><a href="{{ work.category.get_absolute_url }}" class="font-bold text-primary transition hover:text-accent">{{ work.category.name|persian_digits }}</a></dd></div><div class="flex items-start justify-between gap-4"><dt class="text-muted">امتیاز</dt><dd class="font-bold tabular-nums text-ink">{{ work.rating|persian_digits }} از ۵</dd></div></dl></aside>
+  </div>
+</section>
+
+<section id="reviews" class="scroll-mt-40 py-12 sm:py-16">
+  <div class="container-site">
+    <p class="mb-2 text-sm font-bold text-accent">تجربه خواندن</p>
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(20rem,.9fr)] lg:gap-12">
+      <div>
+        <div class="flex items-end justify-between gap-4">
+          <h2 class="section-title">نظر خوانندگان</h2>
+          <span class="rounded-full bg-secondary/50 px-3 py-1.5 text-xs font-bold text-primary">{{ reviews|length|persian_digits }} نظر</span>
+        </div>
+        <div class="mt-6 space-y-4">{% for review in reviews %}<article class="card p-5 sm:p-6"><div class="flex items-start justify-between gap-3"><div class="flex min-w-0 items-center gap-3"><span class="grid size-10 shrink-0 place-items-center rounded-full bg-brand text-sm font-bold text-white">{{ review.user.get_full_name|default:review.user.email|persian_digits|slice:":1" }}</span><div class="min-w-0"><strong class="block truncate">{{ review.user.get_full_name|default:review.user.email|persian_digits }}</strong><time datetime="{{ review.created_at|date:'c' }}" class="mt-1 block text-xs tabular-nums text-muted">{{ review.created_at|jalali_datetime }}</time></div></div>{% include 'partials/review_stars.html' with rating=review.rating %}</div><p class="mt-4 leading-8 text-muted">{{ review.body|persian_digits }}</p></article>{% empty %}<div class="card p-8 text-center"><p class="text-muted">هنوز نظری ثبت نشده؛ اولین خواننده‌ای باشید که تجربه‌اش را می‌نویسد.</p></div>{% endfor %}</div>
+      </div>
+      <div>
+        <h2 class="section-title">نظر شما</h2>
+        {% if user.is_authenticated %}<form action="{% url 'reviews:add' work.id %}" method="post" class="card mt-6 space-y-5 p-6 sm:p-7">{% csrf_token %}<div><label for="rating" class="mb-2 block text-sm font-bold">امتیاز شما</label><select id="rating" name="rating" class="form-control"><option value="5">عالی</option><option value="4">خیلی خوب</option><option value="3">خوب</option><option value="2">بد</option><option value="1">خیلی بد</option></select></div><div><label for="review-body" class="mb-2 block text-sm font-bold">متن نظر</label><textarea id="review-body" name="body" rows="5" required maxlength="1200" class="form-control" placeholder="تجربه شما از خواندن این کتاب..."></textarea></div><button class="btn-primary w-full sm:w-auto">ثبت نظر</button></form>{% else %}<div class="card mt-6 p-6 sm:p-7"><p class="leading-8 text-muted">برای ثبت امتیاز و نوشتن تجربه‌تان، ابتدا وارد حساب کاربری شوید.</p><a href="{% url 'accounts:login' %}?next={{ request.path|urlencode }}" class="btn-primary mt-5">ورود به حساب</a></div>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% if page_obj.has_other_pages %}
+<nav aria-label="صفحه‌بندی" class="mt-10 flex justify-center gap-2">
+  {% if page_obj.has_previous %}
+    <a class="btn-secondary" href="?page={{ page_obj.previous_page_number }}&q={{ query|urlencode }}&category={{ request.GET.category|urlencode }}&sort={{ sort }}">قبلی</a>
+  {% endif %}
+  <span class="grid min-h-11 place-items-center rounded-2xl px-4 text-sm">صفحه {{ page_obj.number|persian_digits }} از {{ page_obj.paginator.num_pages|persian_digits }}</span>
+  {% if page_obj.has_next %}
+    <a class="btn-secondary" href="?page={{ page_obj.next_page_number }}&q={{ query|urlencode }}&category={{ request.GET.category|urlencode }}&sort={{ sort }}">بعدی</a>
+  {% endif %}
+</nav>
+{% endif %}

@@ -1,0 +1,46 @@
+<form method="get" action="{% url 'catalog:list' %}" class="card relative p-3 lg:p-5" data-catalog-filter-form>
+  <div class="absolute end-3 top-3 z-10 lg:relative lg:end-auto lg:top-auto lg:mb-5 lg:flex lg:min-h-10 lg:items-center lg:border-b lg:border-border lg:pb-4">
+    <div class="hidden items-center gap-2.5 lg:flex">
+      <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-secondary/55 text-primary" aria-hidden="true">
+        <i data-lucide="list-filter" class="size-5"></i>
+      </span>
+      <h2 class="text-lg font-bold text-primary">جست‌وجو و فیلتر</h2>
+    </div>
+    <span class="absolute end-0 top-0 hidden size-10 items-center justify-center rounded-xl bg-paper/80 text-accent" data-catalog-loading aria-label="در حال اعمال فیلترها">
+      <i data-lucide="loader-circle" class="size-4 animate-spin motion-reduce:animate-none" aria-hidden="true"></i>
+    </span>
+  </div>
+
+  <div class="grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-5">
+    <div class="col-span-full">
+      <label for="list-search" class="sr-only text-sm font-bold text-ink lg:not-sr-only lg:mb-2 lg:block">جست‌وجو</label>
+      <div class="relative">
+        <i data-lucide="search" class="pointer-events-none absolute start-3.5 top-1/2 size-5 -translate-y-1/2 text-muted" aria-hidden="true"></i>
+        <input id="list-search" type="search" name="q" value="{{ query }}" class="form-control ps-11" placeholder="نام کتاب، نویسنده یا ناشر" autocomplete="off">
+      </div>
+    </div>
+
+    {% if categories %}
+      <div>
+        <label for="category-filter" class="mb-2 block text-sm font-bold text-ink">دسته‌بندی</label>
+        <select id="category-filter" name="category" class="form-control cursor-pointer text-xs sm:text-sm">
+          <option value="">همه دسته‌ها</option>
+          {% for category in categories %}
+            <option value="{{ category.slug }}" {% if request.GET.category == category.slug %}selected{% endif %}>{{ category.name|persian_digits }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    {% endif %}
+
+    <div>
+      <label for="sort-filter" class="mb-2 block text-sm font-bold text-ink">مرتب‌سازی</label>
+      <select id="sort-filter" name="sort" class="form-control cursor-pointer text-xs sm:text-sm">
+        <option value="newest" {% if sort == 'newest' %}selected{% endif %}>جدیدترین</option>
+        <option value="bestselling" {% if sort == 'bestselling' %}selected{% endif %}>پرفروش‌ترین</option>
+        <option value="popular" {% if sort == 'popular' %}selected{% endif %}>محبوب‌ترین</option>
+        <option value="price_low" {% if sort == 'price_low' %}selected{% endif %}>کمترین قیمت</option>
+      </select>
+    </div>
+  </div>
+
+</form>

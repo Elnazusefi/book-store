@@ -1,0 +1,54 @@
+<header data-site-header class="sticky top-0 z-50 border-b border-border/70 bg-surface/85 backdrop-blur-xl transition-shadow duration-300">
+  <div class="container-site">
+    <div class="flex flex-wrap items-center gap-2 py-3 lg:grid lg:min-h-[76px] lg:grid-cols-[1fr_1.5fr_1fr] lg:gap-3">
+      <a href="{% url 'core:home' %}" class="flex shrink-0 items-center gap-2" aria-label="صفحه اصلی الی‌بوک">
+        <span class="grid size-11 place-items-center rounded-2xl bg-brand text-white"><i data-lucide="book-open" class="size-6" aria-hidden="true"></i></span>
+        <span class="hidden text-base font-bold text-primary min-[375px]:inline sm:text-xl">Elibook</span>
+      </a>
+      <form id="site-search" action="{% url 'catalog:list' %}" class="order-3 hidden w-full lg:order-none lg:block" role="search">
+        <label for="global-search" class="sr-only">جست‌وجوی کتاب، نویسنده یا ناشر</label>
+        <div class="relative"><input id="global-search" type="search" name="q" value="{{ request.GET.q }}" class="form-control pe-12" placeholder="نام کتاب، نویسنده یا ناشر..."><button class="absolute inset-y-0 end-1 grid size-11 place-items-center rounded-xl text-primary" aria-label="جست‌وجو"><i data-lucide="search" class="size-5" aria-hidden="true"></i></button></div>
+      </form>
+      <div class="ms-auto flex items-center justify-end gap-2">
+        <button type="button" data-search-toggle aria-expanded="false" aria-controls="site-search" aria-label="جست‌وجوی کتاب" class="grid size-11 place-items-center rounded-2xl border border-border bg-surface text-primary transition hover:bg-secondary/50 aria-expanded:bg-secondary lg:hidden">
+          <i data-lucide="search" class="size-5" aria-hidden="true"></i>
+        </button>
+        <button type="button" data-theme-toggle class="theme-toggle grid size-11 cursor-pointer place-items-center rounded-2xl border border-border bg-surface text-primary transition duration-200 hover:bg-secondary/50" aria-label="فعال‌کردن تم تاریک" aria-pressed="false" title="فعال‌کردن تم تاریک">
+          <i data-lucide="moon" class="theme-icon-dark size-5" aria-hidden="true"></i>
+          <i data-lucide="sun" class="theme-icon-light size-5" aria-hidden="true"></i>
+        </button>
+        <a href="{% url 'cart:detail' %}" data-cart-link class="relative grid size-11 place-items-center rounded-2xl border border-border bg-surface text-primary transition hover:bg-secondary/50" aria-label="سبد خرید؛ {{ cart_count|persian_digits }} کالا"><i data-lucide="shopping-cart" class="size-5" aria-hidden="true"></i>{% if cart_count %}<span data-cart-count class="absolute -end-1 -top-1 grid size-5 place-items-center rounded-full bg-accent-fill text-[10px] font-bold text-white">{{ cart_count|persian_digits }}</span>{% endif %}</a>
+        {% if user.is_authenticated %}<a href="{% url 'accounts:profile' %}" class="btn-primary hidden sm:inline-flex">حساب من</a>{% else %}<a href="{% url 'accounts:login' %}" class="btn-primary hidden sm:inline-flex">ورود / ثبت‌نام</a>{% endif %}
+        <button data-menu-button aria-expanded="false" aria-controls="mobile-menu" class="grid size-11 place-items-center rounded-2xl border border-border lg:hidden" aria-label="نمایش منو"><i data-lucide="menu" class="size-6" aria-hidden="true"></i></button>
+      </div>
+    </div>
+    <div class="hidden border-t border-border/60 py-3 lg:flex lg:items-center lg:justify-between">
+      <nav aria-label="منوی اصلی" class="flex items-center gap-7 text-sm font-medium">
+        <a class="main-nav-link{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'home' %} is-active{% endif %}" href="{% url 'core:home' %}"{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'home' %} aria-current="page"{% endif %}>خانه</a>
+        <a class="main-nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}" href="{% url 'catalog:list' %}"{% if request.resolver_match.namespace == 'catalog' %} aria-current="page"{% endif %}>کتاب‌ها</a>
+        <a class="main-nav-link{% if request.resolver_match.namespace == 'articles' %} is-active{% endif %}" href="{% url 'articles:list' %}"{% if request.resolver_match.namespace == 'articles' %} aria-current="page"{% endif %}>مقالات</a>
+        <a class="main-nav-link{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'about' %} is-active{% endif %}" href="{% url 'core:about' %}"{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'about' %} aria-current="page"{% endif %}>درباره ما</a>
+        <a class="main-nav-link{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'contact' %} is-active{% endif %}" href="{% url 'core:contact' %}"{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'contact' %} aria-current="page"{% endif %}>تماس با ما</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-menu" data-mobile-menu class="mobile-menu-layer lg:hidden" aria-hidden="true">
+  <button type="button" data-menu-backdrop class="mobile-menu-backdrop" aria-label="بستن منو" tabindex="-1"></button>
+  <aside data-menu-panel class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="منوی اصلی">
+    <div class="flex items-center justify-between border-b border-border px-5 py-4">
+      <a href="{% url 'core:home' %}" class="flex items-center gap-2 rounded-2xl" aria-label="رفتن به صفحه اصلی الی‌بوک">
+        <span class="grid size-10 place-items-center rounded-2xl bg-brand text-white"><i data-lucide="book-open" class="size-5" aria-hidden="true"></i></span>
+        <span class="text-lg font-bold text-primary">Elibook</span>
+      </a>
+      <button type="button" data-menu-close class="grid size-11 place-items-center rounded-2xl border border-border text-primary transition hover:bg-secondary/50" aria-label="بستن منو">
+        <i data-lucide="x" class="size-6" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="flex-1 overflow-y-auto px-5 py-5">
+      <nav class="grid gap-1" aria-label="منوی موبایل"><a class="mobile-nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}" href="{% url 'catalog:list' %}"{% if request.resolver_match.namespace == 'catalog' %} aria-current="page"{% endif %}>کتاب‌ها</a><a class="mobile-nav-link{% if request.resolver_match.namespace == 'articles' %} is-active{% endif %}" href="{% url 'articles:list' %}"{% if request.resolver_match.namespace == 'articles' %} aria-current="page"{% endif %}>مقالات</a><a class="mobile-nav-link{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'about' %} is-active{% endif %}" href="{% url 'core:about' %}"{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'about' %} aria-current="page"{% endif %}>درباره ما</a><a class="mobile-nav-link{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'contact' %} is-active{% endif %}" href="{% url 'core:contact' %}"{% if request.resolver_match.namespace == 'core' and request.resolver_match.url_name == 'contact' %} aria-current="page"{% endif %}>تماس با ما</a>{% if user.is_authenticated %}<a class="mobile-nav-link{% if request.resolver_match.namespace == 'accounts' and request.resolver_match.url_name == 'profile' %} is-active{% endif %}" href="{% url 'accounts:profile' %}"{% if request.resolver_match.namespace == 'accounts' and request.resolver_match.url_name == 'profile' %} aria-current="page"{% endif %}>حساب من</a>{% else %}<a class="mobile-nav-link{% if request.resolver_match.namespace == 'accounts' %} is-active{% endif %}" href="{% url 'accounts:login' %}"{% if request.resolver_match.namespace == 'accounts' %} aria-current="page"{% endif %}>ورود / ثبت‌نام</a>{% endif %}</nav>
+    </div>
+  </aside>
+</div>
+

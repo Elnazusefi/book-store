@@ -1,0 +1,74 @@
+<section class="container-site py-4 sm:py-6" aria-labelledby="spotlight-heading" data-spotlight>
+  {% if spotlight %}
+    <div class="book-spotlight">
+      <div class="contents min-w-0 flex-col gap-7 self-center lg:row-span-2 lg:flex">
+        <div class="min-w-0 self-center lg:self-stretch">
+          <h1 id="spotlight-heading" class="spotlight-kicker">
+            <i data-lucide="bookmark" class="size-4" fill="currentColor" aria-hidden="true"></i>
+            از قفسهٔ الی‌بوک
+          </h1>
+          <div class="grid" data-spotlight-announcement aria-live="polite" aria-atomic="true">
+            {% for edition in spotlight %}
+              <div class="spotlight-copy{% if not forloop.first %} invisible{% endif %}" data-spotlight-copy>
+                <h2 class="spotlight-title">{{ edition.work.title_fa|persian_digits }}</h2>
+                <p class="mt-1 text-xs leading-5 text-white/85 sm:text-base">
+                  {{ edition.work.author.name|persian_digits }}
+                  <span class="hidden sm:inline"><span class="mx-2 text-[#e2b78a]">•</span>{{ edition.work.category.name }}</span>
+                </p>
+                <p class="spotlight-summary">{{ edition.work.summary|default:edition.work.description|truncatechars:180|persian_digits }}</p>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="row-start-2 flex min-w-0 flex-wrap items-center gap-5">
+          {% for edition in spotlight %}
+            <a href="{{ edition.work.get_absolute_url }}" data-spotlight-link class="spotlight-link{% if not forloop.first %} hidden{% endif %}" aria-label="مشاهده کتاب و نسخه‌های {{ edition.work.title_fa|persian_digits }}">
+              <span class="sm:hidden">مشاهده کتاب</span><span class="hidden sm:inline">مشاهده نسخه‌ها</span>
+              <i data-lucide="arrow-left" class="size-4" aria-hidden="true"></i>
+            </a>
+          {% endfor %}
+          <a href="{% url 'catalog:list' %}" class="hidden min-h-11 items-center gap-2 text-sm text-white/90 underline decoration-transparent underline-offset-4 hover:decoration-current lg:inline-flex">همه کتاب‌ها</a>
+        </div>
+      </div>
+      <div class="spotlight-scene col-start-2 row-start-1" aria-hidden="true">
+        <svg viewBox="0 0 480 360" fill="none" class="spotlight-arch">
+          <defs>
+            <linearGradient id="arch-light" x1="0" x2="0" y1="0" y2="1">
+              <stop stop-color="#f6dbac" stop-opacity=".27"/>
+              <stop offset="1" stop-color="#f6dbac" stop-opacity="0"/>
+            </linearGradient>
+            <path id="glint" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#ffe2b7"/>
+          </defs>
+          <path d="M66 324V194a174 174 0 0 1 348 0v130" fill="url(#arch-light)" stroke="#efcb9e" stroke-opacity=".6"/>
+          <path d="M54 324V194a186 186 0 0 1 372 0v130M82 324V194a158 158 0 0 1 316 0v130" stroke="#efcb9e" stroke-opacity=".3"/>
+          <use href="#glint" x="125" y="60"/><use href="#glint" x="440" y="138"/><use href="#glint" x="375" y="84"/>
+          <circle cx="102" cy="85" r="2" fill="#ffe2b7"/><circle cx="391" cy="64" r="2" fill="#ffe2b7"/>
+          <path d="M226 24h28M240 10v28M232 16l16 16M232 32l16-16" stroke="#ffe2b7" stroke-width="1.5"/>
+          <ellipse cx="240" cy="322" rx="217" ry="25" fill="#102c28" fill-opacity=".72"/>
+          <ellipse cx="240" cy="315" rx="217" ry="24" fill="#4a6359" stroke="#e5c193" stroke-opacity=".64"/>
+        </svg>
+        {% for edition in spotlight %}
+          <div class="spotlight-volume" data-position="{{ forloop.counter0 }}">
+            {% if edition.cover_src %}
+              <img data-book-cover src="{{ edition.cover_src }}" alt="" width="240" height="360" draggable="false"{% if forloop.first %} fetchpriority="high"{% endif %}>
+            {% endif %}
+            <div class="book-cover-fallback"><strong class="line-clamp-3">{{ edition.work.title_fa|persian_digits }}</strong></div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if spotlight|length > 1 %}
+        <div class="spotlight-controls hidden" data-spotlight-controls>
+          <button type="button" aria-label="کتاب قبلی" data-step="-1"><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+          <div class="hidden items-center gap-1 sm:flex" aria-hidden="true">
+            {% for edition in spotlight %}<span class="spotlight-dot{% if forloop.first %} is-current{% endif %}"></span>{% endfor %}
+          </div>
+          <button type="button" aria-label="کتاب بعدی" data-step="1"><i data-lucide="chevron-left" aria-hidden="true"></i></button>
+        </div>
+      {% endif %}
+    </div>
+  {% else %}
+    <h1 class="section-title" id="spotlight-heading">کتاب‌فروشی الی‌بوک</h1>
+  {% endif %}
+</section>

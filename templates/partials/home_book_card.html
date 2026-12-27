@@ -1,0 +1,41 @@
+<a href="{{ edition.work.get_absolute_url }}{% if link_to_edition %}#edition-{{ edition.book_code }}{% endif %}" class="home-book-card group">
+  {% block book_cover %}
+  <div class="home-book-stage" aria-hidden="true">
+    {% include 'partials/home_card_arch.html' %}
+    <div class="home-book-volume">
+      {% if edition.cover_src %}
+        <img data-book-cover src="{{ edition.cover_src }}" alt="" width="240" height="360" loading="lazy" class="home-book-cover">
+      {% endif %}
+      <span class="book-cover-fallback home-book-jacket" style="--jacket-index: {{ edition.work_id|jacket_index }}">
+        <span class="line-clamp-3">{{ edition.work.title_fa|persian_digits }}</span>
+      </span>
+    </div>
+  </div>
+  {% endblock %}
+
+  <div class="px-3 pb-4 pt-2 text-center">
+    <h3 class="text-lg font-bold leading-7 text-primary [text-wrap:balance] xl:text-xl">{{ edition.work.title_fa|persian_digits }}</h3>
+    <p class="mt-1.5 text-sm leading-6 text-ink/80 [text-wrap:balance]">
+      {{ edition.work.author.name|persian_digits }}
+      <span aria-hidden="true" class="mx-1 text-accent">•</span>
+      {{ edition.publisher.name|persian_digits }}
+    </p>
+  </div>
+
+  <div class="home-book-footer">
+    <div class="min-w-0 tabular-nums">
+      {% if not edition.is_available %}
+        <span class="block text-xs font-bold text-error">ناموجود</span>
+      {% elif edition.current_price < edition.price %}
+        <div class="mb-0.5 flex flex-wrap items-center gap-x-2 text-xs">
+          {% if edition.discount_percent %}
+            <span class="rounded-md bg-accent/20 px-1.5 py-0.5 font-bold text-ink">{{ edition.discount_percent|persian_digits }}٪<span class="sr-only"> تخفیف</span></span>
+          {% endif %}
+          <del class="text-ink/75"><span class="sr-only">قیمت قبل </span>{{ edition.price|persian_price }}<span class="sr-only"> تومان</span></del>
+        </div>
+      {% endif %}
+      <strong class="text-lg text-primary">{{ edition.current_price|persian_price }} <span class="text-xs font-normal text-ink">تومان</span></strong>
+    </div>
+    {% include 'partials/home_card_arrow.html' %}
+  </div>
+</a>

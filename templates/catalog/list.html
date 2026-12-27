@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}فروشگاه کتاب | الی‌بوک{% endblock %}
+
+{% block content %}
+<section class="container-site pb-12 pt-4 lg:pt-12">
+  <div class="mb-4 lg:mb-8">
+    <p class="mb-2 hidden font-bold text-accent lg:block">قفسه الی‌بوک</p>
+    <h1 class="text-2xl font-bold text-primary lg:text-4xl">همه کتاب‌ها</h1>
+    <p class="mt-3 hidden text-muted lg:block">از میان نسخه‌ها و ناشران مختلف انتخاب کنید.</p>
+  </div>
+
+  <div class="grid gap-6 lg:grid-cols-[16rem_minmax(0,1fr)] lg:items-start" data-catalog-page>
+    <aside class="lg:sticky lg:top-28">
+      {% include 'partials/catalog_filter_sidebar.html' %}
+    </aside>
+
+    <div id="catalog-results" class="scroll-mt-28 transition-opacity duration-200" data-catalog-results aria-busy="false" tabindex="-1">
+      {% include 'partials/catalog_book_results.html' %}
+    </div>
+    <p class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-catalog-status></p>
+  </div>
+</section>
+{% endblock %}
+

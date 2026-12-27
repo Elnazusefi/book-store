@@ -1,0 +1,101 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ article.title|persian_digits }} | مجله الی‌بوک{% endblock %}
+{% block meta_description %}{{ article.excerpt|truncatewords:30 }}{% endblock %}
+
+{% block content %}
+  <section class="container-site py-8 sm:py-10 lg:py-12">
+
+    <div dir="ltr" class="grid items-start gap-7 lg:grid-cols-[minmax(0,1fr)_19rem] xl:gap-9">
+      <article dir="rtl" class="min-w-0 overflow-hidden rounded-4xl border border-border bg-surface shadow-card">
+        <header class="px-5 pb-7 pt-7 sm:px-8 sm:pb-9 sm:pt-9 lg:px-10">
+          <div class="flex flex-wrap items-center gap-3 text-sm">
+            <span class="inline-flex items-center gap-2 rounded-full bg-secondary/55 px-3 py-1.5 font-bold text-primary">
+              <i data-lucide="newspaper" aria-hidden="true" class="size-4"></i>
+              مجله الی‌بوک
+            </span>
+            <time datetime="{{ article.published_at|date:'c' }}" class="inline-flex items-center gap-2 tabular-nums text-muted">
+              <i data-lucide="calendar-days" aria-hidden="true" class="size-4"></i>
+              {{ article.published_at|jalali_date }}
+            </time>
+          </div>
+          <h1 class="mt-5 text-3xl font-bold leading-[1.55] text-primary sm:text-4xl sm:leading-[1.5] lg:text-[2.65rem]">{{ article.title|persian_digits }}</h1>
+        </header>
+
+        {% if article.image_src %}
+          <figure class="px-4 sm:px-6 lg:px-8">
+            <div class="aspect-[16/9] overflow-hidden rounded-3xl bg-secondary/50">
+              <img
+                src="{{ article.image_src }}"
+                alt="تصویر مقاله {{ article.title|persian_digits }}"
+                width="1200"
+                height="675"
+                class="h-full w-full object-cover"
+              >
+            </div>
+          </figure>
+        {% endif %}
+
+        <div id="article-content" class="article-detail-prose prose prose-lg prose-stone max-w-none scroll-mt-24 px-5 pb-9 pt-8 leading-9 prose-headings:text-primary prose-p:text-ink prose-a:text-accent prose-strong:text-primary sm:px-8 sm:pb-12 lg:px-10">
+          {{ article.body|persian_digits|linebreaks }}
+        </div>
+      </article>
+
+      <aside dir="rtl" aria-label="سایدبار مقاله" class="min-w-0 space-y-5 lg:sticky lg:top-24">
+        <section class="rounded-3xl border border-border bg-surface p-5 shadow-card sm:p-6">
+          <div class="flex items-center gap-3">
+            <span class="grid size-10 shrink-0 place-items-center rounded-2xl bg-secondary/60 text-primary">
+              <i data-lucide="align-right" aria-hidden="true" class="size-5"></i>
+            </span>
+            <h2 class="text-lg font-bold text-primary">در این مقاله</h2>
+          </div>
+          <p class="mt-4 text-sm leading-7 text-muted">{{ article.excerpt|persian_digits }}</p>
+          <a href="#article-content" class="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-2xl bg-brand px-4 py-2.5 text-sm font-bold text-white transition hover:bg-brand/90">
+            شروع مطالعه
+            <i data-lucide="arrow-down" aria-hidden="true" class="size-4"></i>
+          </a>
+        </section>
+
+        {% if latest_articles %}
+          <section id="latest-articles" class="scroll-mt-24 rounded-3xl border border-border bg-surface p-5 shadow-card sm:p-6">
+            <div class="mb-5 flex items-center justify-between gap-3">
+              <h2 class="text-lg font-bold text-primary">آخرین مطالب</h2>
+              <a href="{% url 'articles:list' %}" class="inline-flex min-h-11 items-center gap-1 rounded-xl px-2 text-xs font-bold text-accent transition hover:bg-secondary/40 hover:text-primary">
+                همه
+                <i data-lucide="arrow-left" aria-hidden="true" class="size-3.5"></i>
+              </a>
+            </div>
+            <div class="divide-y divide-border">
+              {% for latest_article in latest_articles %}
+                <article class="py-4 first:pt-0 last:pb-0">
+                  <a href="{{ latest_article.get_absolute_url }}" class="group flex min-h-16 items-center gap-3 rounded-xl transition focus-visible:bg-secondary/35">
+                    <span class="size-16 shrink-0 overflow-hidden rounded-2xl bg-secondary/55">
+                      {% if latest_article.image_src %}
+                        <img
+                          src="{{ latest_article.image_src }}"
+                          alt=""
+                          loading="lazy"
+                          width="96"
+                          height="96"
+                          class="h-full w-full object-cover transition duration-300 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                        >
+                      {% else %}
+                        <span class="grid h-full w-full place-items-center text-primary" aria-hidden="true">
+                          <i data-lucide="book-open" class="size-5"></i>
+                        </span>
+                      {% endif %}
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block text-sm font-bold leading-6 text-primary transition group-hover:text-accent">{{ latest_article.title|truncatechars:55|persian_digits }}</span>
+                      <time datetime="{{ latest_article.published_at|date:'c' }}" class="mt-1 block text-xs tabular-nums text-muted">{{ latest_article.published_at|jalali_date }}</time>
+                    </span>
+                  </a>
+                </article>
+              {% endfor %}
+            </div>
+          </section>
+        {% endif %}
+      </aside>
+    </div>
+  </section>
+{% endblock %}

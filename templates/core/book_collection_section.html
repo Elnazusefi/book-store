@@ -1,0 +1,12 @@
+<section id="{{ section_id }}" class="container-site py-5 sm:py-8" aria-labelledby="{{ section_id }}-title">
+  {% include 'partials/home_collection_header.html' %}
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 md:gap-5 lg:grid-cols-4" role="list">
+    {% for edition in editions|slice:":4" %}
+      <div role="listitem">
+        {% include 'partials/home_book_card.html' %}
+      </div>
+    {% empty %}
+      <p class="col-span-full py-4 text-sm text-ink">در حال حاضر کتابی در این بخش موجود نیست.</p>
+    {% endfor %}
+  </div>
+</section>

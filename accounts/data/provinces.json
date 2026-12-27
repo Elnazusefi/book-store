@@ -1,0 +1,460 @@
+[
+  {
+    "id": 1,
+    "en": "alborz",
+    "fa": "البرز",
+    "nameEn": "Alborz",
+    "phoneCode": "026",
+    "capitalId": 1,
+    "neighborIds": [
+      19,
+      20,
+      22,
+      28
+    ]
+  },
+  {
+    "id": 2,
+    "en": "ardabil",
+    "fa": "اردبیل",
+    "nameEn": "Ardabil",
+    "phoneCode": "045",
+    "capitalId": 18,
+    "neighborIds": [
+      5,
+      8,
+      31
+    ]
+  },
+  {
+    "id": 3,
+    "en": "bushehr",
+    "fa": "بوشهر",
+    "nameEn": "Bushehr",
+    "phoneCode": "077",
+    "capitalId": 44,
+    "neighborIds": [
+      7,
+      11,
+      15,
+      16
+    ]
+  },
+  {
+    "id": 4,
+    "en": "chaharmahal-and-bakhtiari",
+    "fa": "چهارمحال و بختیاری",
+    "nameEn": "Chaharmahal and Bakhtiari",
+    "phoneCode": "038",
+    "capitalId": 81,
+    "neighborIds": [
+      6,
+      15,
+      16,
+      18
+    ]
+  },
+  {
+    "id": 5,
+    "en": "east-azerbaijan",
+    "fa": "آذربایجان شرقی",
+    "nameEn": "East Azerbaijan",
+    "phoneCode": "041",
+    "capitalId": 121,
+    "neighborIds": [
+      2,
+      29,
+      31
+    ]
+  },
+  {
+    "id": 6,
+    "en": "isfahan",
+    "fa": "اصفهان",
+    "nameEn": "Isfahan",
+    "phoneCode": "031",
+    "capitalId": 185,
+    "neighborIds": [
+      4,
+      7,
+      16,
+      18,
+      19,
+      23,
+      25,
+      27,
+      30
+    ]
+  },
+  {
+    "id": 7,
+    "en": "fars",
+    "fa": "فارس",
+    "nameEn": "Fars",
+    "phoneCode": "071",
+    "capitalId": 292,
+    "neighborIds": [
+      3,
+      6,
+      11,
+      13,
+      16,
+      30
+    ]
+  },
+  {
+    "id": 8,
+    "en": "gilan",
+    "fa": "گیلان",
+    "nameEn": "Gilan",
+    "phoneCode": "013",
+    "capitalId": 396,
+    "neighborIds": [
+      2,
+      20,
+      22,
+      31
+    ]
+  },
+  {
+    "id": 9,
+    "en": "golestan",
+    "fa": "گلستان",
+    "nameEn": "Golestan",
+    "phoneCode": "017",
+    "capitalId": 448,
+    "neighborIds": [
+      20,
+      21,
+      25
+    ]
+  },
+  {
+    "id": 10,
+    "en": "hamadan",
+    "fa": "همدان",
+    "nameEn": "Hamadan",
+    "phoneCode": "081",
+    "capitalId": 477,
+    "neighborIds": [
+      14,
+      17,
+      18,
+      19,
+      22,
+      31
+    ]
+  },
+  {
+    "id": 11,
+    "en": "hormozgan",
+    "fa": "هرمزگان",
+    "nameEn": "Hormozgan",
+    "phoneCode": "076",
+    "capitalId": 506,
+    "neighborIds": [
+      3,
+      7,
+      13,
+      26
+    ]
+  },
+  {
+    "id": 12,
+    "en": "ilam",
+    "fa": "ایلام",
+    "nameEn": "Ilam",
+    "phoneCode": "084",
+    "capitalId": 546,
+    "neighborIds": [
+      14,
+      15,
+      18
+    ]
+  },
+  {
+    "id": 13,
+    "en": "kerman",
+    "fa": "کرمان",
+    "nameEn": "Kerman",
+    "phoneCode": "034",
+    "capitalId": 571,
+    "neighborIds": [
+      7,
+      11,
+      26,
+      27,
+      30
+    ]
+  },
+  {
+    "id": 14,
+    "en": "kermanshah",
+    "fa": "کرمانشاه",
+    "nameEn": "Kermanshah",
+    "phoneCode": "083",
+    "capitalId": 642,
+    "neighborIds": [
+      10,
+      12,
+      17,
+      18
+    ]
+  },
+  {
+    "id": 15,
+    "en": "khuzestan",
+    "fa": "خوزستان",
+    "nameEn": "Khuzestan",
+    "phoneCode": "061",
+    "capitalId": 674,
+    "neighborIds": [
+      3,
+      4,
+      12,
+      16,
+      18
+    ]
+  },
+  {
+    "id": 16,
+    "en": "kohgiluyeh-and-boyer-ahmad",
+    "fa": "کهگیلویه و بویراحمد",
+    "nameEn": "Kohgiluyeh and Boyer-Ahmad",
+    "phoneCode": "074",
+    "capitalId": 752,
+    "neighborIds": [
+      3,
+      4,
+      6,
+      7,
+      15
+    ]
+  },
+  {
+    "id": 17,
+    "en": "kurdistan",
+    "fa": "کردستان",
+    "nameEn": "Kurdistan",
+    "phoneCode": "087",
+    "capitalId": 769,
+    "neighborIds": [
+      10,
+      14,
+      29,
+      31
+    ]
+  },
+  {
+    "id": 18,
+    "en": "lorestan",
+    "fa": "لرستان",
+    "nameEn": "Lorestan",
+    "phoneCode": "066",
+    "capitalId": 798,
+    "neighborIds": [
+      4,
+      6,
+      10,
+      12,
+      14,
+      15,
+      19
+    ]
+  },
+  {
+    "id": 19,
+    "en": "markazi",
+    "fa": "مرکزی",
+    "nameEn": "Markazi",
+    "phoneCode": "086",
+    "capitalId": 823,
+    "neighborIds": [
+      1,
+      6,
+      10,
+      18,
+      22,
+      23,
+      28
+    ]
+  },
+  {
+    "id": 20,
+    "en": "mazandaran",
+    "fa": "مازندران",
+    "nameEn": "Mazandaran",
+    "phoneCode": "011",
+    "capitalId": 857,
+    "neighborIds": [
+      1,
+      8,
+      9,
+      22,
+      25,
+      28
+    ]
+  },
+  {
+    "id": 21,
+    "en": "north-khorasan",
+    "fa": "خراسان شمالی",
+    "nameEn": "North Khorasan",
+    "phoneCode": "058",
+    "capitalId": 914,
+    "neighborIds": [
+      9,
+      24,
+      25
+    ]
+  },
+  {
+    "id": 22,
+    "en": "qazvin",
+    "fa": "قزوین",
+    "nameEn": "Qazvin",
+    "phoneCode": "028",
+    "capitalId": 936,
+    "neighborIds": [
+      1,
+      8,
+      10,
+      19,
+      20,
+      31
+    ]
+  },
+  {
+    "id": 23,
+    "en": "qom",
+    "fa": "قم",
+    "nameEn": "Qom",
+    "phoneCode": "025",
+    "capitalId": 961,
+    "neighborIds": [
+      6,
+      19,
+      25,
+      28
+    ]
+  },
+  {
+    "id": 24,
+    "en": "razavi-khorasan",
+    "fa": "خراسان رضوی",
+    "nameEn": "Razavi Khorasan",
+    "phoneCode": "051",
+    "capitalId": 967,
+    "neighborIds": [
+      21,
+      25,
+      27
+    ]
+  },
+  {
+    "id": 25,
+    "en": "semnan",
+    "fa": "سمنان",
+    "nameEn": "Semnan",
+    "phoneCode": "023",
+    "capitalId": 1040,
+    "neighborIds": [
+      6,
+      9,
+      20,
+      21,
+      23,
+      24,
+      27,
+      28
+    ]
+  },
+  {
+    "id": 26,
+    "en": "sistan-and-baluchestan",
+    "fa": "سیستان و بلوچستان",
+    "nameEn": "Sistan and Baluchestan",
+    "phoneCode": "054",
+    "capitalId": 1060,
+    "neighborIds": [
+      11,
+      13,
+      27
+    ]
+  },
+  {
+    "id": 27,
+    "en": "south-khorasan",
+    "fa": "خراسان جنوبی",
+    "nameEn": "South Khorasan",
+    "phoneCode": "056",
+    "capitalId": 1098,
+    "neighborIds": [
+      6,
+      13,
+      24,
+      25,
+      26,
+      30
+    ]
+  },
+  {
+    "id": 28,
+    "en": "tehran",
+    "fa": "تهران",
+    "nameEn": "Tehran",
+    "phoneCode": "021",
+    "capitalId": 1126,
+    "neighborIds": [
+      1,
+      19,
+      20,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 29,
+    "en": "west-azerbaijan",
+    "fa": "آذربایجان غربی",
+    "nameEn": "West Azerbaijan",
+    "phoneCode": "044",
+    "capitalId": 1168,
+    "neighborIds": [
+      5,
+      17,
+      31
+    ]
+  },
+  {
+    "id": 30,
+    "en": "yazd",
+    "fa": "یزد",
+    "nameEn": "Yazd",
+    "phoneCode": "035",
+    "capitalId": 1210,
+    "neighborIds": [
+      6,
+      7,
+      13,
+      27
+    ]
+  },
+  {
+    "id": 31,
+    "en": "zanjan",
+    "fa": "زنجان",
+    "nameEn": "Zanjan",
+    "phoneCode": "024",
+    "capitalId": 1232,
+    "neighborIds": [
+      2,
+      5,
+      8,
+      10,
+      17,
+      22,
+      29
+    ]
+  }
+]

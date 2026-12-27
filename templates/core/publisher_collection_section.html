@@ -1,0 +1,34 @@
+{% load static %}
+<section id="{{ section_id }}" class="container-site py-5 sm:py-8" aria-labelledby="{{ section_id }}-title">
+  {% include 'partials/home_collection_header.html' with slider_controls=True %}
+
+  <div class="swiper publisher-slider" data-publisher-slider>
+    <div class="swiper-wrapper" role="list">
+      {% for publisher in publishers %}
+        <div class="swiper-slide h-auto" role="listitem">
+          <a href="{{ publisher.get_absolute_url }}" class="home-publisher-card group">
+            <div class="home-book-stage max-w-52" aria-hidden="true">
+              {% include 'partials/home_card_arch.html' %}
+              <div class="home-publisher-logo">
+                {% if publisher.featured_logo or publisher.logo_url %}
+                  <img src="{% if publisher.featured_logo %}{% static publisher.featured_logo %}{% else %}{{ publisher.logo_url }}{% endif %}"
+                       alt="" width="100" height="100" loading="lazy" class="size-full object-contain">
+                {% else %}
+                  {{ publisher.name|persian_digits|slice:':1' }}
+                {% endif %}
+              </div>
+            </div>
+            <h3 class="px-3 pb-4 pt-2 text-center font-bold leading-7 text-primary [text-wrap:balance] sm:text-lg xl:text-xl">{{ publisher.name|persian_digits }}</h3>
+            <div class="home-book-footer">
+              <span class="text-xs text-ink sm:text-sm">
+                <strong class="text-base tabular-nums text-primary sm:text-lg">{{ publisher.title_count|persian_digits }}</strong>
+                عنوان کتاب
+              </span>
+              {% include 'partials/home_card_arrow.html' %}
+            </div>
+          </a>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
