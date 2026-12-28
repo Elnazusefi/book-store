@@ -1,6 +1,7 @@
 from datetime import date, timedelta
 from unittest.mock import Mock, patch
 
+import requests
 from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
@@ -40,7 +41,6 @@ class PhoneRequestFormTests(TestCase):
     MELIPAYAMAK_FROM="500012345",
     MELIPAYAMAK_OTP_BODY_ID="",
     MELIPAYAMAK_TIMEOUT_SECONDS=10,
-    OTP_LOG_CODE=False,
 )
 class MelipayamakDeliveryTests(TestCase):
     @patch("accounts.services.requests.post")
@@ -105,57 +105,31 @@ class MelipayamakDeliveryTests(TestCase):
         self.assertEqual(post.call_count, 2)
         self.assertEqual(post.call_args_list[1].kwargs["data"]["from"], "500012345")
 
-    @override_settings(DEBUG=True, OTP_LOG_CODE=True)
     @patch("accounts.services.requests.post")
-    @patch("accounts.services.logger.warning")
-    def test_development_send_logs_masked_phone_and_otp(self, warning, post):
-        response = Mock()
-        response.json.return_value = "1234567890123456"
-        response.raise_for_status.return_value = None
-        post.return_value = response
+    def test_sms_code_is_not_logged_even_in_debug_mode(self, post):
+        post.return_value.json.return_value = "1234567890123456"
+        for debug in (True, False):
+            with self.subTest(debug=debug), self.settings(DEBUG=debug):
+                with self.assertLogs("accounts.services", level="DEBUG") as logs:
+                    message_id = send_otp("09121234567", "654321")
 
-        send_otp("09121234567", "654321")
+                self.assertEqual(message_id, "1234567890123456")
+                self.assertNotIn("654321", "\n".join(logs.output))
 
-        warning.assert_called_once_with(
-            "Development OTP for ***%s: %s",
-            "4567",
-            "654321",
-        )
-
-    @override_settings(DEBUG=True, OTP_LOG_CODE=True)
+    @override_settings(DEBUG=True)
+    @patch("accounts.views.secrets.randbelow", return_value=554321)
     @patch("accounts.services.requests.post")
-    @patch("accounts.services.logger.warning")
-    def test_development_otp_stays_available_when_provider_fails(self, warning, post):
-        response = Mock()
-        response.json.return_value = 11
-        response.raise_for_status.return_value = None
-        post.return_value = response
+    def test_failed_sms_does_not_log_code_or_keep_challenge_active(self, post, _randbelow):
+        post.side_effect = requests.RequestException("Failed to send 654321")
+        with self.assertLogs("accounts.services", level="DEBUG") as logs:
+            response = self.client.post(
+                reverse("accounts:login"),
+                {"action": "request_code", "phone": "09121234567"},
+            )
 
-        result = send_otp("09121234567", "654321")
-
-        self.assertEqual(result, "")
-        self.assertEqual(warning.call_count, 2)
-        warning.assert_any_call(
-            "Development OTP for ***%s: %s",
-            "4567",
-            "654321",
-        )
-        warning.assert_any_call(
-            "Melipayamak delivery failed; keeping the development OTP active"
-        )
-
-    @override_settings(DEBUG=False, OTP_LOG_CODE=False)
-    @patch("accounts.services.requests.post")
-    @patch("accounts.services.logger.warning")
-    def test_production_send_does_not_log_the_otp(self, warning, post):
-        response = Mock()
-        response.json.return_value = "1234567890123456"
-        response.raise_for_status.return_value = None
-        post.return_value = response
-
-        send_otp("09121234567", "654321")
-
-        warning.assert_not_called()
+        self.assertContains(response, "ارتباط با ملی‌پیامک برقرار نشد.")
+        self.assertFalse(OTPChallenge.objects.exists())
+        self.assertNotIn("654321", "\n".join(logs.output))
 
     @patch("accounts.services.requests.post")
     def test_provider_error_is_translated_to_a_useful_message(self, post):
@@ -171,7 +145,6 @@ class MelipayamakDeliveryTests(TestCase):
 @override_settings(
     OTP_BACKEND="console",
     OTP_EXPOSE_CODE=True,
-    OTP_LOG_CODE=False,
     OTP_RESEND_SECONDS=0,
 )
 class PhoneOTPFlowTests(TestCase):

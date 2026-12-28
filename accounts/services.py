@@ -150,7 +150,7 @@ def _send_with_melipayamak(phone, code):
         )
         response.raise_for_status()
     except requests.RequestException as error:
-        logger.warning("Melipayamak %s request failed: %s", operation, error)
+        logger.warning("Melipayamak %s request failed: %s", operation, type(error).__name__)
         raise OTPDeliveryError("ارتباط با ملی‌پیامک برقرار نشد.") from error
 
     result = _melipayamak_result(response)
@@ -159,33 +159,15 @@ def _send_with_melipayamak(phone, code):
     if not result.lstrip("-").isdigit() or result.startswith("-"):
         raise OTPDeliveryError("پاسخ نامعتبر از ملی‌پیامک دریافت شد.")
     masked_phone = f"***{phone[-4:]}"
-    logger.info("Melipayamak accepted OTP for %s with recId %s", masked_phone, result)
+    logger.info("Melipayamak accepted OTP for %s", masked_phone)
     return result
 
 
 def send_otp(phone, code):
-    """Deliver an OTP through the configured backend.
-
-    OTP_LOG_CODE may expose the code in development only. A production backend
-    must be configured explicitly so a deployment can never pretend that a code
-    was sent.
-    """
-    if settings.OTP_LOG_CODE:
-        logger.warning("Development OTP for ***%s: %s", phone[-4:], code)
-
+    """Deliver an OTP without logging the code, including in debug mode."""
     backend = settings.OTP_BACKEND
     if backend == "console":
-        result = ""
-    elif backend == "melipayamak":
-        try:
-            result = _send_with_melipayamak(phone, code)
-        except OTPDeliveryError:
-            if not settings.OTP_LOG_CODE:
-                raise
-            logger.warning(
-                "Melipayamak delivery failed; keeping the development OTP active"
-            )
-            result = ""
-    else:
-        raise OTPDeliveryError(f"OTP backend '{backend}' is not configured.")
-    return result
+        return ""
+    if backend == "melipayamak":
+        return _send_with_melipayamak(phone, code)
+    raise OTPDeliveryError(f"OTP backend '{backend}' is not configured.")
