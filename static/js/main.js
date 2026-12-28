@@ -798,14 +798,6 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
-    profileDashboard.querySelectorAll("[data-order-items-toggle]").forEach((toggle) => {
-      const items = document.getElementById(toggle.getAttribute("aria-controls"));
-      toggle.addEventListener("click", () => {
-        items.hidden = !items.hidden;
-        toggle.setAttribute("aria-expanded", String(!items.hidden));
-      });
-    });
-
     const addressForm = profileDashboard.querySelector("[data-address-form]");
     if (addressForm) {
       const provinceSelect = addressForm.querySelector("[name='province']");

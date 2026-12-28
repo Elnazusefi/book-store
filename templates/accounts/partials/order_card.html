@@ -1,6 +1,6 @@
 <article class="profile-order-card">
   <div class="profile-order-summary">
-    <button type="button" class="profile-order-products group text-start" aria-expanded="false" aria-controls="order-items-{{ order.id }}" data-order-items-toggle>
+    <div class="profile-order-products">
       <span class="profile-order-covers" aria-hidden="true">
         {% for item in order.items.all %}
           {% if forloop.counter <= 3 %}
@@ -15,9 +15,9 @@
       </span>
       <span class="profile-order-identity">
         <span class="profile-order-number" dir="ltr">#{{ order.number|persian_digits }}</span>
-        <strong>{{ order.items.all|length|persian_digits }} عنوان <i data-lucide="chevron-down" class="inline size-4 transition-transform group-aria-expanded:rotate-180" aria-hidden="true"></i></strong>
+        <strong>{{ order.items.all|length|persian_digits }} عنوان</strong>
       </span>
-    </button>
+    </div>
 
     <div class="profile-order-delivery">
       {% include 'accounts/partials/order_time.html' %}
@@ -38,26 +38,5 @@
       <span>جزئیات سفارش</span>
     </a>
   </div>
-  <ul id="order-items-{{ order.id }}" hidden class="divide-y divide-border border-t border-border px-3 sm:px-5">
-    {% for item in order.items.all %}
-      <li class="flex items-center gap-3 py-3">
-        <a class="flex min-w-0 flex-1 items-center gap-3" href="{{ item.edition.work.get_absolute_url }}#edition-{{ item.edition.book_code }}">
-          <span class="h-16 w-12 shrink-0 overflow-hidden rounded-lg">
-            {% if item.edition.cover_src %}
-              <img data-book-cover src="{{ item.edition.cover_src }}" alt="جلد کتاب {{ item.title|persian_digits }}" width="48" height="64" class="h-full w-full object-cover" loading="lazy">
-            {% endif %}
-            <span class="book-cover-fallback p-1">{{ item.title|persian_digits|slice:':1' }}</span>
-          </span>
-          <span class="min-w-0 flex-1 text-xs leading-6 text-muted [overflow-wrap:anywhere]">
-            <strong class="block text-sm leading-6 text-primary">{{ item.title|persian_digits }}</strong>
-            <span class="flex flex-wrap gap-x-2"><span>{{ item.publisher|persian_digits }}</span><span class="whitespace-nowrap">{{ item.quantity|persian_digits }} نسخه</span></span>
-            قیمت واحد <span class="inline-block">{{ item.unit_price|persian_price }} تومان</span>
-          </span>
-        </a>
-      </li>
-    {% empty %}
-      <li class="py-3 text-sm text-muted">کتابی برای این سفارش ثبت نشده است.</li>
-    {% endfor %}
-  </ul>
   {% include 'accounts/partials/order_dialog.html' with payment=order.verified_payments.0 %}
 </article>
