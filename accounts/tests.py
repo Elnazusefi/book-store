@@ -349,8 +349,24 @@ class PhoneOTPFlowTests(TestCase):
         self.assertContains(response, "زمان اعتبار کد تمام شده است")
         self.assertFalse(User.objects.filter(phone=self.phone).exists())
 
+    def test_footer_favorites_opens_profile_library_after_login(self):
+        profile_url = reverse("accounts:profile")
+        login_url = f'{reverse("accounts:login")}?next={profile_url}%23library'
+        page = self.client.get(reverse("core:about"))
+        self.assertContains(page, f'href="{login_url}">علاقه‌مندی‌ها</a>')
+
+        self.client.get(login_url)
+        self.request_code()
+        response = self.client.post(
+            reverse("accounts:login"),
+            {"action": "verify_code", "code": self.client.session["accounts_pending_otp_dev_code"]},
+        )
+        self.assertRedirects(response, f"{profile_url}#library")
+        page = self.client.get(reverse("core:about"))
+        self.assertContains(page, f'href="{profile_url}#library">علاقه‌مندی‌ها</a>')
+
     def test_safe_next_url_is_preserved_through_verification(self):
-        destination = reverse("wishlist:detail")
+        destination = reverse("catalog:list")
         self.client.get(reverse("accounts:login"), {"next": destination})
         self.request_code()
         code = self.client.session["accounts_pending_otp_dev_code"]

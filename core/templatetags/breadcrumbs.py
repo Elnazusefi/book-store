@@ -45,8 +45,6 @@ def breadcrumbs(context):
         current_label = getattr(article, "title", "جزئیات مقاله")
     elif view_name == "cart:detail":
         current_label = "سبد خرید"
-    elif view_name == "wishlist:detail":
-        current_label = "قفسه علاقه‌مندی‌ها"
     elif view_name == "orders:checkout":
         items.append({"label": "سبد خرید", "url": reverse("cart:detail")})
         current_label = "نشانی و پرداخت"

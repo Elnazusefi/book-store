@@ -7,7 +7,7 @@ from catalog.models import Author, Category, Edition, Publisher, Work
 from .models import WishlistItem
 
 
-class WishlistShelfTests(TestCase):
+class WishlistTests(TestCase):
     def setUp(self):
         self.user = get_user_model().objects.create_user(
             email="reader@example.com",
@@ -36,20 +36,21 @@ class WishlistShelfTests(TestCase):
 
         self.assertEqual(str(item), "کتاب نمونه — reader@example.com")
 
-    def test_shelf_book_links_to_work_detail(self):
-        response = self.client.get(reverse("wishlist:detail"))
+    def test_standalone_wishlist_page_is_removed(self):
+        self.assertEqual(self.client.get("/wishlist/").status_code, 404)
+
+    def test_profile_library_book_links_to_work_detail(self):
+        response = self.client.get(reverse("accounts:profile"))
 
         self.assertContains(response, f"{self.work.get_absolute_url()}#edition-{self.edition.book_code}")
-        self.assertContains(response, "مشاهده نسخه نشر نشر نمونه از کتاب کتاب نمونه")
-        self.assertContains(response, "bookshelf-cover-fallback")
+        self.assertContains(response, self.work.title_fa)
 
-    def test_empty_shelf_has_catalog_action(self):
-        WishlistItem.objects.all().delete()
+    def test_removing_last_book_returns_to_empty_profile_library(self):
+        response = self.client.post(reverse("wishlist:toggle", args=[self.edition.id]), follow=True)
 
-        response = self.client.get(reverse("wishlist:detail"))
-
-        self.assertContains(response, "قفسه شما هنوز خالی است")
-        self.assertContains(response, reverse("catalog:list"))
+        self.assertRedirects(response, reverse("accounts:profile", fragment="library"))
+        self.assertContains(response, "کتابخانه شما خالی است")
+        self.assertContains(response, f'href="{reverse("catalog:list")}" class="btn-primary mt-5">کشف کتاب‌ها</a>')
 
     def test_ajax_toggle_removes_and_adds_book_with_requested_messages(self):
         url = reverse("wishlist:toggle", args=[self.edition.id])

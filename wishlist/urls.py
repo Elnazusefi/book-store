@@ -1,4 +1,4 @@
 from django.urls import path
 from . import views
 app_name = "wishlist"
-urlpatterns = [path("", views.detail, name="detail"), path("toggle/<int:edition_id>/", views.toggle, name="toggle")]
+urlpatterns = [path("toggle/<int:edition_id>/", views.toggle, name="toggle")]

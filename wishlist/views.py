@@ -1,11 +1,13 @@
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.http import JsonResponse
-from django.shortcuts import get_object_or_404, redirect, render
+from django.shortcuts import get_object_or_404, redirect
+from django.urls import reverse
+
 from catalog.models import Edition
 from .models import WishlistItem
-@login_required
-def detail(request): return render(request, "wishlist/detail.html", {"items": request.user.wishlist_items.select_related("edition", "edition__work", "edition__work__author", "edition__publisher")})
+
+
 @login_required
 def toggle(request, edition_id):
     if request.method == "POST":
@@ -21,5 +23,5 @@ def toggle(request, edition_id):
         if request.headers.get("x-requested-with") == "XMLHttpRequest":
             return JsonResponse({"is_wishlisted": is_wishlisted, "message": message})
         messages.success(request, message)
-    return redirect(request.POST.get("next") or "wishlist:detail")
+    return redirect(request.POST.get("next") or reverse("accounts:profile", fragment="library"))
 
